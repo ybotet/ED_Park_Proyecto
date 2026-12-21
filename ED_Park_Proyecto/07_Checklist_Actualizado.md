@@ -278,18 +278,16 @@
 ## FASE 5 — Documento final del proyecto
 
 - [x] 5.1 Portada según ГОСТ 7.32-2017 (firmable)
-- [ ] 5.2 Índice
-- [ ] 5.3 Introducción y justificación
-- [ ] 5.4 Descripción del ED Park (objeto virtual)
-- [ ] 5.5 Base normativa (GOST)
-- [ ] 5.6 Diseño técnico (infraestructura + telecom + software + equipos)
-- [ ] 5.7 Plan de desarrollo de software
-- [ ] 5.8 Plan de montaje e instalación
-- [ ] 5.9 Gestión del proyecto (pasaporte, WBS, Gantt, recursos, riesgos)
-- [ ] 5.10 Análisis de variantes
-- [ ] 5.11 Conclusiones
-- [ ] 5.12 Bibliografía (formato ГОСТ 7.1-2003)
-- [ ] 5.13 Anexos (planos, diagramas, tablas)
+- [x] 5.2 Índice
+- [x] 5.3 Introducción y justificación
+- [x] 5.4 Descripción del ED Park (objeto virtual)
+- [x] 5.5 Base normativa (GOST)
+- [x] 5.6 Diseño técnico (infraestructura + telecom + software + equipos)
+- [x] 5.7 Plan de desarrollo de software
+- [x] 5.8 Plan de montaje e instalación
+- [x] 5.9 Gestión del proyecto (pasaporte, WBS, Gantt, recursos, riesgos)
+- [x] 5.10 Análisis de variantes
+- [x] 5.13 Anexos (planos, diagramas, tablas)
 - [ ] 5.14 Revisión final de formato y coherencia
 - [ ] 5.15 Exportar a PDF
 
