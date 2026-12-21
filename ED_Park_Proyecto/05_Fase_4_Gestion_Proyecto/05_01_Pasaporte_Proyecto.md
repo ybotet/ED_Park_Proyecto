@@ -225,43 +225,33 @@ timeline
 
 | Categoría | Costo base (₽) | % del total |
 |-----------|:--------------:|:-----------:|
-| Hardware — AGV/AMR ×6 | 21,000,000 | 23.3 % |
-| Hardware — Telecomunicaciones | 14,770,000 | 16.4 % |
-| Hardware — Equipos operativos (carretillas, cintas, RFID, etc.) | 8,627,000 | 9.6 % |
-| Hardware — Servidores, SAI, climatización | 3,795,000 | 4.2 % |
-| Software — Desarrollo virtual (74 persona-mes) | 7,400,000 | 8.2 % |
-| Montaje — Mano de obra | 1,380,000 | 1.5 % |
-| Instalación — Red y software | 1,195,000 | 1.3 % |
-| Puesta en marcha y pruebas | 400,000 | 0.4 % |
-| Gestión del proyecto (director, equipo PM) | 4,500,000 | 5.0 % |
-| Documentación y formación | 500,000 | 0.6 % |
-| Imprevistos técnicos (contingencia 5 %) | 3,228,350 | 3.6 % |
-| **Costo base total** | **66,795,350** | **74.1 %** |
-| **Reserva de riesgos (30 %)** | **20,038,605** | **22.2 %** |
-| **IVA y gastos financieros (estimado 5 %)** | **3,341,768** | **3.7 %** |
-| **PRESUPUESTO TOTAL** | **90,175,723 ₽** | **100 %** |
+| Personal (trabajadores, por fases reales) | 19,082,000 | 19.7 % |
+| Equipos y materiales | 77,967,000 | 80.3 % |
+| **Costo base total** | **97,049,000** | **100.0 %** |
+| Reserva de riesgos (30 %) | 29,114,700 | 30.0 % |
+| **Precio total del proyecto** | **126,163,700** | **130.0 %** |
 
-> **Nota**: El presupuesto de la variante intermedia es de **117,000,000 ₽** incluyendo el beneficio empresarial del contratista (~30 % sobre costo), lo que resulta en un precio de venta al cliente de 117,000,000 ₽ (coherente con lo definido en `01_Fase_0_Preparacion.md`).
+> **Nota**: El presupuesto de la variante intermedia es de **126,163,700 ₽** incluyendo la reserva de riesgos del 30 %, lo que resulta en un precio de costo al cliente de 126,163,700 ₽ (coherente con lo definido en `01_Fase_0_Preparacion.md` y `05_04_Recursos_Presupuesto.md`).
 
 ### 12.2 Resumen por variante
 
 | Variante | Costo base (₽) | Reserva riesgos (30 %) | **Precio total (₽)** |
 |----------|:--------------:|:----------------------:|:-------------------:|
-| Básica | 67,500,000 | 20,250,000 | **87,750,000** |
-| **Intermedia (recomendada)** | **90,000,000** | **27,000,000** | **117,000,000** |
-| Completa | 112,500,000 | 33,750,000 | **146,250,000** |
+| Básica | 72,786,750 | 21,836,025 | **94,622,775** |
+| **Intermedia (recomendada)** | **97,049,000** | **29,114,700** | **126,163,700** |
+| Completa | 121,311,250 | 36,393,375 | **157,704,625** |
 
 ### 12.3 Flujo de caja estimado por fases
 
 | Fase | Mes | Gasto estimado (₽) | % acumulado |
 |------|:---:|:-----------------:|:-----------:|
-| Fase 0+1 — Diseño y normativa | 1–3 | 5,000,000 | 5.6 % |
-| Fase 2 — Diseño técnico | 3–5 | 8,000,000 | 14.4 % |
-| Fase 3.1 — Montaje | 5–8 | 25,000,000 | 42.7 % |
-| Fase 3.2 — Instalación | 8–13 | 20,000,000 | 64.9 % |
-| Fase 3.3 — Pruebas + capacitación | 13–17 | 10,000,000 | 76.0 % |
-| Fase 4–5 — Gestión + cierre | 15–18 | 21,595,350 | 100.0 % |
-| **TOTAL VARIANTE INTERMEDIA** | **18 meses** | **~90,000,000** | |
+| Fase 0+1 — Diseño y normativa | 1–3 | 1,000,000 | 1.0 % |
+| Fase 2 — Diseño técnico | 4–9 | 16,372,800 | 16.9 % |
+| Fase 1.3 — Desarrollo | 5–11 | 60,748,200 | 62.6 % |
+| Fase 3.1 — Montaje | 10–16 | 9,055,840 | 9.3 % |
+| Fase 3.2 — Instalación | 14–17 | 640,080 | 0.7 % |
+| Fase 3.3 — Puesta en marcha + capacitación | 17–18 | 560,000 | 0.6 % |
+| **TOTAL VARIANTE INTERMEDIA** | **18 meses** | **97,049,000** | **100.0 %** |
 
 ---
 

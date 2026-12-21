@@ -277,7 +277,7 @@
 
 ## FASE 5 — Documento final del proyecto
 
-- [ ] 5.1 Portada según ГОСТ 7.32-2017 (firmable)
+- [x] 5.1 Portada según ГОСТ 7.32-2017 (firmable)
 - [ ] 5.2 Índice
 - [ ] 5.3 Introducción y justificación
 - [ ] 5.4 Descripción del ED Park (objeto virtual)

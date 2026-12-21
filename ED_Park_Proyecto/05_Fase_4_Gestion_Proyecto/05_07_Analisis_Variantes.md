@@ -218,8 +218,8 @@ Configuración "llave en mano" para cliente que busca **máxima automatización,
 
 | Dimensión | **Básica** | **Intermedia ⭐** | **Completa** |
 |-----------|:----------:|:-----------------:|:------------:|
-| **Precio venta (₽)** | 89,062,500 | **117,000,000** | 252,787,500 |
-| **Costo base (₽)** | 57,000,000 | 77,545,000 | 149,800,000 |
+| **Precio venta (₽)** | 94,622,775 | **126,163,700** | 157,704,625 |
+| **Costo base (₽)** | 72,786,750 | **97,049,000** | 121,311,250 |
 | **Reserva riesgos** | 25 % | **30 %** | 35 % |
 | **Plazo** | 16 meses | **18 meses** | 30 meses |
 | **Superficie operativa** | 5,000 m² | **5,000 m²** | 10,000 m² (2 fases) |
@@ -241,7 +241,7 @@ Configuración "llave en mano" para cliente que busca **máxima automatización,
 
 ### 6.1 Variante recomendada: **INTERMEDIA**
 
-> **La variante Intermedia (117,000,000 ₽, 18 meses) es la recomendada para la presentación y defensa del proyecto.**
+> **La variante Intermedia (126,163,700 ₽, 18 meses) es la recomendada para la presentación y defensa del proyecto.**
 
 ### 6.2 Justificación técnica
 
@@ -271,7 +271,7 @@ Configuración "llave en mano" para cliente que busca **máxima automatización,
 
 ### 6.5 Argumentario de venta al cliente (elevator pitch)
 
-> *"La variante Intermedia le entrega **hoy** un parque logístico de clase mundial (5,000 m², 6 AGV autónomos con V2X, ciberseguridad SL 2, redundancia cuádruple) por **117M ₽ en 18 meses**. Cumple íntegramente la normativa rusa (GOST) y cubana, y su arquitectura **abierta** le permite duplicar capacidad a 10,000 m² en 12 meses adicionales sin tirar cable ni reprogramar la red. La Básica le ahorra 24 % hoy pero le costará 35 % más mañana al migrar; la Completa le da todo mañana pero requiere 116 % más de inversión y 12 meses extra de espera. La Intermedia es el **punto de equilibrio óptimo**: máximo valor por rublo invertido, riesgo controlado, y futuro asegurado."*
+> *"La variante Intermedia le entrega **hoy** un parque logístico de clase mundial (5,000 m², 6 AGV autónomos con V2X, ciberseguridad SL 2, redundancia cuádruple) por **126,163,700 ₽ en 18 meses**. Cumple íntegramente la normativa rusa (GOST) y cubana, y su arquitectura **abierta** le permite duplicar capacidad a 10,000 m² en 12 meses adicionales sin tirar cable ni reprogramar la red. La Básica le ahorra 25 % hoy pero le costará 35 % más mañana al migrar; la Completa le da todo mañana pero requiere 25 % más de inversión y 12 meses extra de espera. La Intermedia es el **punto de equilibrio óptimo**: máximo valor por rublo invertido, riesgo controlado, y futuro asegurado."*
 
 ---
 
@@ -308,9 +308,9 @@ Configuración "llave en mano" para cliente que busca **máxima automatización,
 
 El análisis de variantes demuestra que el **ED Park no es un proyecto "talla única"**, sino una plataforma escalable con tres puntos de entrada claros:
 
-1. **Básica (89M ₽)**: Entrada baja, migración costosa — para cliente conservador o primera automatización
-2. **Intermedia ⭐ (117M ₽)**: **Punto de equilibrio óptimo** — cumplimiento académico total, riesgo/retorno atractivo, arquitectura abierta
-3. **Completa (253M ₽)**: Visión estratégica 10 años — para cliente líder con capital y ambición de mercado
+1. **Básica (94.6M ₽)**: Entrada baja, migración costosa — para cliente conservador o primera automatización
+2. **Intermedia ⭐ (126.2M ₽)**: **Punto de equilibrio óptimo** — cumplimiento académico total, riesgo/retorno atractivo, arquitectura abierta
+3. **Completa (157.7M ₽)**: Visión estratégica 10 años — para cliente líder con capital y ambición de mercado
 
 La **recomendación formal es la Variante Intermedia** por ser la única que satisface simultáneamente: (a) el requisito académico del Tema Nº 12 completo, (b) la viabilidad técnica con tecnologías maduras, (c) la vendibilidad comercial en el mercado cubano actual, y (d) la extensibilidad contractual hacia la Variante Completa sin re-ingeniería.
 

@@ -85,22 +85,23 @@ Estimar los recursos necesarios (personal, equipos, materiales), calcular el pre
 
 | Categoría | Costo base (₽) | % del total |
 |-----------|---------------|-------------|
-| Personal (18 meses) | 62,100,000 | 69.0% |
-| Equipos y materiales | 52,967,000 | 58.8% |
-| **Costo base total** | **90,000,000** | **100.0%** |
-| Reserva de riesgos (30%) | 27,000,000 | 30.0% |
-| **Precio total del proyecto** | **117,000,000** | **130.0%** |
+| Personal (trabajadores, por fases reales) | 19,082,000 | 19.7% |
+| Equipos y materiales | 77,967,000 | 80.3% |
+| **Costo base total** | **97,049,000** | **100.0%** |
+| Reserva de riesgos (30%) | 29,114,700 | 30.0% |
+| **Precio total del proyecto** | **126,163,700** | **130.0%** |
 
 ### 3.1 Flujo de caja estimado por fases
 
 | Fase | Mes | Costo acumulado (₽) | % del presupuesto |
 |------|-----|---------------------|-------------------|
-| 1.1 Análisis | 1-3 | 6,500,000 | 5.6% |
-| 1.2 Diseño | 4-9 | 22,000,000 | 18.8% |
-| 1.3 Desarrollo | 5-11 | 35,000,000 | 29.9% |
-| 1.4 Montaje | 10-16 | 75,000,000 | 64.1% |
-| 1.5 Pruebas | 14-17 | 95,000,000 | 81.2% |
-| 1.6 Despliegue | 17-18 | 117,000,000 | 100.0% |
+| 1.1 Análisis | 1-3 | 1,000,000 | 1.0% |
+| 1.2 Diseño | 4-9 | 16,372,800 | 16.9% |
+| 1.3 Desarrollo | 5-11 | 60,748,200 | 62.6% |
+| 1.4 Montaje | 10-16 | 9,055,840 | 9.3% |
+| 1.5 Pruebas | 14-17 | 640,080 | 0.7% |
+| 1.6 Despliegue | 17-18 | 560,000 | 0.6% |
+| **TOTAL VARIANTE INTERMEDIA** | **18 meses** | **97,049,000** | **100.0%** |
 
 ---
 
@@ -108,13 +109,13 @@ Estimar los recursos necesarios (personal, equipos, materiales), calcular el pre
 
 | Tipo de riesgo | Probabilidad | Impacto | Reserva asignada (₽) |
 |----------------|--------------|---------|---------------------|
-| Riesgos técnicos (interferencias, latencia) | Media | Alto | 7,000,000 |
+| Riesgos técnicos (interferencias, latencia) | Media | Alto | 6,000,000 |
 | Riesgos de ciberseguridad (V2X, IoT, red) | Baja | Muy alto | 5,000,000 |
-| Riesgos de plazo y presupuesto | Media | Medio | 6,000,000 |
+| Riesgos de plazo y presupuesto | Media | Medio | 5,500,000 |
 | Riesgos financieros (tipo de cambio, inflación) | Media | Alto | 4,000,000 |
-| Riesgos regulatorios en Cuba | Baja | Alto | 3,000,000 |
-| Riesgos de proveedores | Media | Medio | 2,000,000 |
-| **Reserva total de riesgos** | | | **27,000,000** |
+| Riesgos regulatorios en Cuba | Baja | Alto | 3,500,000 |
+| Riesgos de proveedores | Media | Medio | 5,114,700 |
+| **Reserva total de riesgos** | | | **29,114,700** |
 
 **Reserva de riesgos:** 30% del costo base (dentro del rango 20-70% definido en el alcance).
 
@@ -124,11 +125,11 @@ Estimar los recursos necesarios (personal, equipos, materiales), calcular el pre
 
 | Concepto | Importe (₽) |
 |----------|-------------|
-| Costo base del proyecto | 90,000,000 |
-| Reserva de riesgos (30%) | 27,000,000 |
-| **Precio de costo** | **117,000,000** |
-| Margen comercial (25%) | 29,250,000 |
-| **Precio de venta** | **146,250,000** |
+| Costo base del proyecto | 97,049,000 |
+| Reserva de riesgos (30%) | 29,114,700 |
+| **Precio de costo** | **126,163,700** |
+| Margen comercial (25%) | 31,540,925 |
+| **Precio de venta** | **157,704,625** |
 
 ---
 
