@@ -29,6 +29,8 @@ Capa de datos con tres motores especializados:
 
 Backup diario en SRV-03.
 
+> **Véase Anexo A** — Diagrama de arquitectura de software (A-08), flujo de datos (A-09) e integración (A-10).
+
 ## 2.4. Metodología de desarrollo
 
 | Parámetro | Valor |
@@ -94,6 +96,8 @@ Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 10 medidas:
 
 **Resumen montaje:** 8 tareas, ~50 días hábiles, 20 personas, costo mano de obra ~1,380,000 €
 
+> **Véase Anexo A** — Esquemas de montaje y ubicación física (A-02).
+
 ## 2.9. Plan de instalación de red y software (IT-01 a IT-13)
 
 | ID | Tarea | Duración | Recursos | Dependencias | Entregable |
@@ -114,6 +118,8 @@ Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 10 medidas:
 
 **Resumen instalación:** 13 tareas, ~58 días, 17 personas, ~1,195,000 €
 
+> **Véase Anexo A** — Diagramas de red y cobertura (A-01, A-03, A-04, A-06, A-07).
+
 ## 2.10. Puesta en marcha y pruebas de aceptación (PT-01 a PT-08)
 
 | ID | Prueba | Criterios de aceptación | Duración |
@@ -128,6 +134,8 @@ Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 10 medidas:
 | PT-08 | Operación AGV real | 8 h, 6 AGV, 0 colisiones, ≥ 95 % misiones | 2 días |
 
 **Resumen pruebas:** ~26 días hábiles, ~400,000 €
+
+> **Véase Anexo A** — Diagramas de validación y operación (A-05, A-09, A-10).
 
 ## 2.11. Plan de validación global
 

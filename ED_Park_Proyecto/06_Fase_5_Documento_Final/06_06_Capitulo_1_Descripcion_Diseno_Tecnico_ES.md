@@ -101,6 +101,8 @@ El ED Park implementa las 17 tecnologías de telecomunicaciones del Tema Nº 12,
 | Gateways y edge gateways | ГОСТ Р ИСО 15745-4-2010 | 4 gateways (Zigbee→MQTT, RFID→TCP, Modbus→OPC-UA), 4 edge gateways |
 | PTP (sincronización temporal) | IEEE 1588-2019 | Jerarquía GM→BC→TC→OC, precisión < 1 µs |
 
+> **Véase Anexo A** — Diagramas y esquemas de telecomunicaciones (A-01 a A-07).
+
 ## 1.7. Infraestructura física
 
 | Elemento | Especificación |
@@ -126,6 +128,8 @@ El ED Park implementa las 17 tecnologías de telecomunicaciones del Tema Nº 12,
 
 Metodología: Scrum, sprints de 2 semanas, 9 hitos, 15 meses de desarrollo, 74 persona-mes.
 
+> **Véase Anexo A** — Diagrama de arquitectura de software (A-08) y flujo de datos (A-09).
+
 ## 1.9. Equipos de hardware
 
 | Categoría | Cantidad | Modelo de referencia | Costo total (₽) |
@@ -145,6 +149,8 @@ Metodología: Scrum, sprints de 2 semanas, 9 hitos, 15 meses de desarrollo, 74 p
 | Equipos telecom | Consolidado | APs ×14, switches ×10, gNB ×4, RSU ×5, edge GW ×4 | 14,770,000 |
 | **Total hardware** | **~293 unidades** | | **~52,967,000** |
 
+> **Véase Anexo B** — Tablas detalladas de equipos (B-01 a B-05).
+
 ## 1.10. Ciberseguridad (SL 2)
 
 Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 9 medidas de seguridad:
@@ -158,6 +164,8 @@ Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 9 medidas de seguri
 7. Backup diario en SRV-03 con procedimiento de recuperación.
 8. Auditoría de logs y eventos con timestamps PTP ±1 µs.
 9. Escaneo de vulnerabilidades OWASP ZAP (objetivo: 0 vulnerabilidades críticas).
+
+> **Véase Anexo C** — Trazabilidad GEST (equipos y módulos → normas aplicables).
 
 ## 1.11. Checklist del capítulo
 

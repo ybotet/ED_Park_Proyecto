@@ -36,6 +36,8 @@ El WBS se organiza en 6 fases y 42 tareas:
 | 1.6 | Despliegue | 45 días | 15.05.2028 – 14.07.2028 | 560,000 | Personal formado, producción iniciada, cierre |
 | **Total** | **445 días** | **02.11.2026 – 14.07.2028** | **97,049,000** | |
 
+> **Véase Anexo F** — WBS completa con las 42 tareas y dependencias.
+
 ## 3.4. Detalle de tareas del WBS
 
 ### 3.4.1. Fase 1.1 — Análisis
@@ -116,6 +118,8 @@ El WBS se organiza en 6 fases y 42 tareas:
 **Duración total del proyecto:** 445 días (02.11.2026 – 14.07.2028)  
 **Costo base total:** 97,049,000 ₽
 
+> **Véase Anexo G** — Diagrama de Gantt completo con todas las tareas y hitos M1-M5.
+
 ## 3.6. Recursos y presupuesto
 
 ### 3.6.1. Presupuesto por categoría
@@ -135,6 +139,8 @@ El WBS se organiza en 6 fases y 42 tareas:
 | **Precio de costo** | **126,163,700** |
 | Margen comercial (25%) | 31,540,925 |
 | **Precio de venta** | **157,704,625** |
+
+> **Véase Anexo D** — Presupuesto detallado con flujo de caja por fases y reserva de riesgos por tipo.
 
 ### 3.6.3. Matriz RACI
 
@@ -172,6 +178,8 @@ Se identificaron **28 riesgos** en 6 categorías:
 - **R-01 Interferencias RF:** Site survey RF, diseño de canales Wi-Fi 6E (6 GHz), cableado blindado S/FTP, filtros EMI, pruebas de convivencia.
 - **R-05 Degradación V2X/V2I:** RSU ×5 con diversidad espacial, OBU dual radio, pruebas de canal, algoritmo de fallback, monitoreo PER < 1 %.
 - **R-13 Retraso licencias:** Gestor administrativo dedicado, pre-tramitación, contrato con gestoría local, hito M-03 con holgura de 4 semanas.
+
+> **Véase Anexo E** — Matriz de riesgos completa con los 28 riesgos, niveles y análisis cuantitativo.
 
 ## 3.8. Comunicación y seguimiento
 
