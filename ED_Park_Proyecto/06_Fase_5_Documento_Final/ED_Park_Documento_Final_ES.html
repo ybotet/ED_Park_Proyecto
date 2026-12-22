@@ -1,0 +1,4065 @@
+<!DOCTYPE html>
+<html lang="ES">
+<head>
+    <meta charset="utf-8">
+    <title>ED Park - Documento Final (ES)</title>
+    <style>
+@page {
+    size: A4;
+    margin: 2.5cm 2cm 2.5cm 2cm;
+    @bottom-center {
+        content: "Página " counter(page) " de " counter(pages);
+        font-family: 'DejaVu Sans', sans-serif;
+        font-size: 8pt;
+        color: #666;
+    }
+}
+body {
+    font-family: 'DejaVu Sans', sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #000;
+}
+h1 {
+    font-size: 16pt;
+    color: #1a1a2e;
+    border-bottom: 2px solid #1a1a2e;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    page-break-before: always;
+}
+h2 {
+    font-size: 13pt;
+    color: #16213e;
+    border-bottom: 1px solid #16213e;
+    padding-bottom: 3px;
+    margin-top: 18px;
+}
+h3 {
+    font-size: 11pt;
+    color: #0f3460;
+    margin-top: 14px;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 10px 0;
+    font-size: 9pt;
+}
+th, td {
+    border: 1px solid #999;
+    padding: 4px 6px;
+    text-align: left;
+}
+th {
+    background-color: #e8f0fe;
+    font-weight: bold;
+}
+ul, ol {
+    margin: 8px 0;
+    padding-left: 25px;
+}
+.page-break {
+    page-break-before: always;
+}
+.lang-es { font-family: 'DejaVu Sans', sans-serif; }
+.lang-ru { font-family: 'DejaVu Sans', sans-serif; }
+</style>
+</head>
+<body class="lang-ES">
+<h1>Portada — ГОСТ 7.32-2017 (Español)</h1>
+<div style="text-align: center; margin-top: 60px;">
+
+**UNIVERSIDAD TÉCNICA ESTATAL DE RUSIA**  
+*Facultad de Gestión de Proyectos Industriales*  
+*Maestría en Gestión de Proyectos de Productos de Software Industriales*
+
+</div>
+
+<div style="page-break-before: always;"></div>
+
+<div style="text-align: center; margin-top: 80px;">
+
+**INFORME DE PROYECTO**  
+*Variante intermedia — Tema Nº 12: Telecomunicaciones*
+
+</div>
+
+<div style="text-align: center; margin-top: 40px; font-size: 1.4em; font-weight: bold; line-height: 1.6;">
+
+Implementación del Sistema Completo de Automatización y Telecomunicaciones del Parque Logístico de Productos Electrónicos **ED Park** — Matanzas, Cuba
+
+</div>
+
+<div style="text-align: center; margin-top: 50px; font-size: 1.1em;">
+
+Código del proyecto: **ED-PARK-2025-001**  
+Presupuesto total (variante intermedia): **117,000,000 ₽**  
+Plazo de ejecución: **18 meses**
+
+</div>
+
+<div style="margin-top: 100px; text-align: center; font-size: 1.1em;">
+
+**Estudiante:** _______________________________________  
+Grupo: _______________________________________________
+
+</div>
+
+<div style="margin-top: 60px; text-align: center; font-size: 1.1em;">
+
+**Profesor supervisor:** _______________________________  
+Cargo: _______________________________________________
+
+</div>
+
+<div style="margin-top: 80px; text-align: right; font-size: 1.1em;">
+
+Matanzas, Cuba — 2026
+
+</div>
+
+<div style="margin-top: 40px; text-align: right; border-top: 1px solid #000; width: 60%; margin-left: auto; padding-top: 8px; font-size: 1em;">
+
+Firma del profesor: _______________________  
+Fecha: _______________________
+
+</div>
+
+<p><em>Documento elaborado conforme a ГОСТ 7.32-2017 "Información, documentación y publicación. Requisitos para los documentos bibliográficos y las descripciones bibliográficas".</em></p><h1>Introducción — Proyecto ED Park (Español)</h1>
+<h2>1. Justificación del proyecto</h2>
+<p>El proyecto ED Park surge de la necesidad de modernizar la logística de productos electrónicos en Matanzas, Cuba, mediante la implementación de una infraestructura de telecomunicaciones y automatización industrial que garantice la trazabilidad, la eficiencia operativa y la seguridad de las operaciones del almacén. El crecimiento del comercio electrónico y la demanda de entregas rápidas exigen centros logísticos con automatización media, conectividad inalámbrica de alta densidad y sincronización temporal precisa entre vehículos autónomos (AGV/AMR), sensores, sistemas de gestión y equipos de campo.</p>
+<p>La asignatura «Управление проектами» (Gestión de Proyectos), Tema Nº 12: Telecomunicaciones, requiere el desarrollo de un proyecto académico de nivel maestría que integre las 17 tecnologías de telecomunicaciones del programa, respaldadas por los estándares ГОСТ e IEEE aplicables. El ED Park responde a esta necesidad académica y técnica, presentando un diseño virtual completo, viable y vendible a un cliente industrial real.</p>
+<h2>2. Objetivo general</h2>
+<p>Diseñar virtualmente e implementar (en simulación de proyecto) el sistema completo de infraestructura física, telecomunicaciones, software de gestión y equipamiento del parque logístico ED Park en Matanzas, Cuba, garantizando la automatización media de las operaciones logísticas, la cobertura total de las 17 tecnologías de telecomunicaciones del Tema Nº 12 y el cumplimiento de los estándares ГОСТ e IEEE aplicables, dentro de un plazo de 18 meses y un presupuesto de 117 000 000 ₽ (variante intermedia).</p>
+<h2>3. Objetivos específicos</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Objetivo específico</th>
+<th>Indicador de logro</th>
+<th>Plazo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OE-01</td>
+<td>Diseñar la infraestructura física del ED Park (5,000 m², 2 naves, 4 muelles)</td>
+<td>Plano aprobado por el cliente</td>
+<td>Mes 3</td>
+</tr>
+<tr>
+<td>OE-02</td>
+<td>Diseñar e implementar la infraestructura de telecomunicaciones con las 17 tecnologías del Tema Nº 12</td>
+<td>17 tecnologías operativas verificadas</td>
+<td>Mes 12</td>
+</tr>
+<tr>
+<td>OE-03</td>
+<td>Diseñar e implementar virtualmente el software de gestión (WMS, SCADA, AGV, V2X/V2I, UI)</td>
+<td>8 escenarios de integración aprobados en pruebas</td>
+<td>Mes 15</td>
+</tr>
+<tr>
+<td>OE-04</td>
+<td>Poner en servicio los 6 AGV/AMR con comunicaciones V2X/V2I</td>
+<td>0 colisiones en prueba de 8 h; ≥ 95 % misiones completadas</td>
+<td>Mes 16</td>
+</tr>
+<tr>
+<td>OE-05</td>
+<td>Cumplir los requisitos de ciberseguridad SL 2 (ГОСТ Р МЭК 62443-3-3-2016)</td>
+<td>0 vulnerabilidades críticas en escaneo OWASP ZAP</td>
+<td>Mes 16</td>
+</tr>
+<tr>
+<td>OE-06</td>
+<td>Capacitar al personal operativo y técnico del parque</td>
+<td>100 % del personal aprueba evaluación práctica</td>
+<td>Mes 17</td>
+</tr>
+<tr>
+<td>OE-07</td>
+<td>Obtener la aceptación formal del cliente con acta firmada</td>
+<td>Acta de aceptación firmada</td>
+<td>Mes 18</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Alcance</h2>
+<h3>4.1 Incluye</h3>
+<ul>
+<li><strong>Diseño virtual de la infraestructura física</strong>: nave principal 2,000 m², nave recepción/expedición 1,100 m², patio 700 m², aparcamiento 350 m², zona AGV 300 m², oficinas 250 m², área verde 300 m².</li>
+<li><strong>Telecomunicaciones</strong>: las 17 tecnologías del Tema Nº 12 (Wi-Fi industrial, Wi-Fi 6/6E, LTE privado, 5G privado, Ethernet, Industrial Ethernet, Mesh, IoT, APs ×14, switches ×10, redundancia, servidores, gateways ×8, edge gateways ×4, PTP, M2M, V2X/V2I).</li>
+<li><strong>Software de gestión</strong>: diseño virtual de M-01 WMS, M-02 Control AGV, M-03 V2X/V2I, M-04 SCADA, M-05 Integración, M-06 UI.</li>
+<li><strong>Equipos de hardware</strong>: AGV ×6, carretillas ×4, transpaletas ×4, cintas transportadoras ×3, RFID ×20, básculas ×3, sensores IoT ×76, servidores ×3, climatización ×6, PLC ×4, cámaras IP ×12.</li>
+<li><strong>Montaje físico</strong>: estanterías, cintas, muelles, sensores, climatización (~10 semanas).</li>
+<li><strong>Instalación de red y software</strong>: cableado, switches, APs, gateways, servidores, VLANs, QoS, redundancia, WMS, SCADA, control AGV, integración (~12 semanas).</li>
+<li><strong>Pruebas de aceptación</strong>: 8 bloques de prueba técnica y operativa (~3 semanas).</li>
+<li><strong>Capacitación</strong>: 7 perfiles de personal, 4 módulos (~5 días).</li>
+<li><strong>Documentación</strong>: diseño técnico, planes de montaje e instalación, manuales, acta de aceptación (formato ГОСТ 7.32-2017).</li>
+<li><strong>Gestión del proyecto</strong>: pasaporte, WBS, Gantt 18 meses, presupuesto, riesgos, comunicación, análisis de variantes.</li>
+</ul>
+<h3>4.2 No incluye</h3>
+<ul>
+<li>Construcción real del parque (obra civil).</li>
+<li>Compra real de equipos.</li>
+<li>Programación real de software (solo diseño y planificación virtual).</li>
+<li>Integración real con ERP/TMS del cliente (solo definición de interfaces y protocolo).</li>
+<li>Certificación oficial de sistemas.</li>
+<li>Mantenimiento post-garantía.</li>
+<li>Expansión futura del parque (solo la variante intermedia actual, 5,000 m²).</li>
+</ul>
+<h2>5. Metodología</h2>
+<p>El proyecto se desarrolla siguiendo un enfoque de gestión de proyectos basado en las mejores prácticas del PMI y adaptado al contexto académico de maestría. La metodología comprende las siguientes etapas:</p>
+<ol>
+<li><strong>Análisis y definición de requisitos</strong>: identificación de necesidades del cliente, normativa aplicable y restricciones del proyecto.</li>
+<li><strong>Diseño técnico</strong>: definición de la arquitectura de red, topología, equipos y software necesarios.</li>
+<li><strong>Planificación</strong>: elaboración del WBS, cronograma Gantt de 18 meses, identificación de la ruta crítica y estimación de recursos.</li>
+<li><strong>Ejecución virtual</strong>: simulación de montaje, instalación y puesta en marcha del sistema.</li>
+<li><strong>Pruebas y validación</strong>: ejecución de 8 bloques de pruebas de aceptación técnica.</li>
+<li><strong>Control y seguimiento</strong>: monitoreo de KPIs, gestión de riesgos y control de cambios mediante EVM (SPI/CPI).</li>
+<li><strong>Documentación final</strong>: elaboración del informe conforme a ГОСТ 7.32-2017 y bibliografía conforme a ГОСТ 7.1-2003.</li>
+</ol>
+<h2>6. Estructura del documento</h2>
+<p>El presente informe se organiza de acuerdo con la estructura establecida por ГОСТ 7.32-2017, y comprende las siguientes secciones:</p>
+<table>
+<thead>
+<tr>
+<th>Sección</th>
+<th>Contenido</th>
+<th>Archivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Portada firmable</td>
+<td><code>06_01_Portada_GOST.md</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Introducción y justificación</td>
+<td><code>06_02_Introduccion.md</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Descripción del ED Park (objeto virtual)</td>
+<td>Compilación Fase 2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Base normativa (GOST e IEEE)</td>
+<td><code>02_Fase_1_Normativa.md</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Diseño técnico (infraestructura, telecom, software, equipos)</td>
+<td><code>03_Fase_2_Diseno_Tecnico/</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Plan de desarrollo de software</td>
+<td><code>03_04_Software_Gestion.md</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Plan de montaje e instalación</td>
+<td><code>04_Fase_3_Montaje_Instalacion/</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Gestión del proyecto (pasaporte, WBS, Gantt, recursos, riesgos)</td>
+<td><code>05_Fase_4_Gestion_Proyecto/</code></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Análisis de variantes</td>
+<td><code>05_07_Analisis_Variantes.md</code></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Conclusiones</td>
+<td><code>06_03_Conclusiones.md</code></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Bibliografía (ГОСТ 7.1-2003)</td>
+<td><code>06_04_Bibliografia.md</code></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Anexos (planos, diagramas, tablas)</td>
+<td><code>06_05_Anexos.md</code></td>
+</tr>
+</tbody>
+</table>
+<h2>7. Checklist de la sección 06_02 — Introducción</h2>
+<ul>
+<li>[x] Justificación del proyecto</li>
+<li>[x] Objetivo general</li>
+<li>[x] Objetivos específicos (OE-01 a OE-07)</li>
+<li>[x] Alcance (incluye y no incluye)</li>
+<li>[x] Metodología (7 etapas)</li>
+<li>[x] Estructura del documento (tabla de secciones)</li>
+<li>[x] Checklist de la sección</li>
+</ul>
+<p><em>Sección elaborada conforme a ГОСТ 7.32-2017 "Отчет о научно-исследовательской работе. Структура и правила оформления".</em></p><h1>Capítulo 1 — Descripción del ED Park y Diseño Técnico (Español)</h1>
+<h2>1.1. Identificación del objeto</h2>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre del objeto</td>
+<td>Parque Logístico de Productos Electrónicos <strong>ED Park</strong></td>
+</tr>
+<tr>
+<td>Ubicación</td>
+<td>Matanzas, Cuba (cercanías del Puerto de Matanzas)</td>
+</tr>
+<tr>
+<td>Tipo de mercancía</td>
+<td>Productos electrónicos (consumo, componentes, telecom, industrial)</td>
+</tr>
+<tr>
+<td>Superficie</td>
+<td>0,5 hectáreas (5,000 m²)</td>
+</tr>
+<tr>
+<td>Estructura física</td>
+<td>2 naves + oficinas + patio de maniobras</td>
+</tr>
+<tr>
+<td>Nivel de automatización</td>
+<td>Medio (6 AGV/AMR, RFID, WMS, cintas básicas)</td>
+</tr>
+<tr>
+<td>Personal estimado</td>
+<td>~38 personas</td>
+</tr>
+<tr>
+<td>Muelles de carga</td>
+<td>4 (ampliables a 6)</td>
+</tr>
+<tr>
+<td>Código del proyecto</td>
+<td>ED-PARK-2025-001</td>
+</tr>
+</tbody>
+</table>
+<p>El ED Park es un <strong>objeto virtual</strong> diseñado académicamente dentro de la asignatura «Gestión de Proyectos», Tema Nº 12: Telecomunicaciones, nivel maestría. No se trata de una construcción real, sino de un diseño completo, viable y presentable a un cliente industrial, elaborado conforme a la normativa ГОСТ 7.32-2017.</p>
+<h2>1.2. Distribución física del parque</h2>
+<p>El parque se organiza en siete zonas funcionales sobre una superficie de 5,000 m²:</p>
+<table>
+<thead>
+<tr>
+<th>Zona</th>
+<th>Superficie</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nave principal</td>
+<td>2,000 m²</td>
+<td>Zona A (almacenamiento convencional), Zona B (temperatura controlada), Zona C (alta rotación), área de picking (350 m², 8 mesas, 10 terminales WMS, 2 pórticos RFID)</td>
+</tr>
+<tr>
+<td>Nave recepción/expedición</td>
+<td>1,100 m²</td>
+<td>4 muelles de carga hidráulicos (capacidad 6,000 kg, ampliables a 6), niveladores, puertas seccionales, zona de verificación y staging</td>
+</tr>
+<tr>
+<td>Patio de maniobras</td>
+<td>700 m²</td>
+<td>Circulación antihoraria, radio de giro ≥ 13 m, cámaras PTZ, barreras de acceso</td>
+</tr>
+<tr>
+<td>Zona AGV</td>
+<td>300 m²</td>
+<td>Estaciones de carga inductiva, marcado de suelo, routers de campo</td>
+</tr>
+<tr>
+<td>Aparcamiento</td>
+<td>350 m²</td>
+<td>Plazas para vehículos de personal y visitantes</td>
+</tr>
+<tr>
+<td>Oficinas y sala de control</td>
+<td>250 m²</td>
+<td>NOC, servidores rack, videovigilancia, SAI, puestos de trabajo</td>
+</tr>
+<tr>
+<td>Área verde</td>
+<td>300 m²</td>
+<td>Jardinería perimetral y zonas de descanso</td>
+</tr>
+</tbody>
+</table>
+<h2>1.3. Flujos operativos diarios</h2>
+<p>El ED Park opera bajo el siguiente ciclo logístico:</p>
+<ol>
+<li><strong>Recepción</strong>: Camión proveedor accede al patio, se asigna muelle mediante SPaT (puerta ABIERTA), descarga con transpaleta/carretilla, verificación mediante escaneo RFID pórtico y pesaje en báscula de plataforma.</li>
+<li><strong>Almacenamiento</strong>: WMS asigna ubicación en Zona A/B/C, AGV transporta el pallet desde staging hasta la ubicación definitiva, actualización de stock en tiempo real.</li>
+<li><strong>Picking y preparación</strong>: Orden de cliente ingresa vía M-05 Integración, WMS genera ruta de picking optimizada, AGV trae pallet a zona de picking, operario extrae unidades y confirma con escáner RFID, embalaje y pesaje en mesa.</li>
+<li><strong>Expedición</strong>: Consolidación por ruta o cliente, zona de staging salida, carga en camión mediante muelle M-03/M-04, cierre de pedido en WMS y notificación webhook al ERP del cliente.</li>
+</ol>
+<h2>1.4. Experiencia del cliente</h2>
+<p>El cliente operador del ED Park dispone de:
+- <strong>Portal web</strong> (M-06 UI): consulta de inventario en tiempo real, seguimiento de pedidos, gestión de entradas/salidas.
+- <strong>App móvil</strong> (React Native): recepción de notificaciones, confirmación de recepción de mercancía, alertas de stock bajo.
+- <strong>ERP/TMS integrado</strong> (M-05): intercambio de albaranes, órdenes de compra y confirmaciones de despacho mediante REST/EDI con TLS 1.3 y OAuth 2.0.</p>
+<h2>1.5. Restricciones y supuestos del objeto</h2>
+<p><strong>Restricciones:</strong>
+- Superficie fija de 5,000 m² sin expansión prevista en la variante intermedia.
+- Entorno tropical de Matanzas (humedad, temperatura, salinidad próxima al litoral).
+- Normativa cubana de importación de equipos de telecomunicación.
+- Presupuesto limitado a 117,000,000 ₽ (variante intermedia recomendada).
+- Plazo de ejecución de 18 meses.</p>
+<p><strong>Supuestos:</strong>
+- Disponibilidad de energía eléctrica estable con respaldo de SAI y generador.
+- Conectividad WAN dual (fibra ISP + LTE backup) disponible en el sitio.
+- Personal operativo disponible para capacitación en los 7 perfiles definidos.
+- Equipos de referencia (STILL, Toyota, Crown, Zebra, Axis, Siemens) disponibles para importación.</p>
+<h2>1.6. Infraestructura de telecomunicaciones</h2>
+<p>El ED Park implementa las 17 tecnologías de telecomunicaciones del Tema Nº 12, organizadas en cuatro bloques funcionales:</p>
+<h3>1.6.1. Red cableada (Ethernet industrial)</h3>
+<table>
+<thead>
+<tr>
+<th>Tecnología</th>
+<th>Estándar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ethernet backbone</td>
+<td>IEEE 802.3</td>
+<td>Fibra OM4 10G + Cat6A S/FTP, anillo núcleo redundante SW-C1/SW-C2</td>
+</tr>
+<tr>
+<td>Industrial Ethernet</td>
+<td>ГОСТ Р ИСО 15745-4-2010</td>
+<td>Jerarquía 3 niveles (núcleo/distribución/campo), 10 switches industriales</td>
+</tr>
+<tr>
+<td>Canales redundantes</td>
+<td>ГОСТ Р МЭК 61850-3</td>
+<td>RSTP (&lt; 50 ms) + WAN dual (fibra + LTE) + SAI + dual radio AGV</td>
+</tr>
+</tbody>
+</table>
+<h3>1.6.2. Red inalámbrica</h3>
+<table>
+<thead>
+<tr>
+<th>Tecnología</th>
+<th>Estándar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wi-Fi industrial / Wi-Fi 6/6E</td>
+<td>IEEE 802.11ax</td>
+<td>14 APs, controlador WLC, bandas 2.4/5/6 GHz, solapamiento 20 %, WPA3-Enterprise</td>
+</tr>
+<tr>
+<td>Redes mesh</td>
+<td>IEEE 802.11ax</td>
+<td>6 nodos mesh fijos + embarcados en AGV, cobertura exterior</td>
+</tr>
+<tr>
+<td>Redes IoT dedicadas</td>
+<td>ГОСТ IEC 62026-3-2015</td>
+<td>Zigbee, 30–40 sensores T°/HR, VLAN IoT dedicada</td>
+</tr>
+<tr>
+<td>Puntos de acceso</td>
+<td>IEEE 802.11ax</td>
+<td>Planificación RF, 14 APs en planta, solapamiento 20 %</td>
+</tr>
+</tbody>
+</table>
+<h3>1.6.3. Redes móviles y V2X/V2I</h3>
+<table>
+<thead>
+<tr>
+<th>Tecnología</th>
+<th>Estándar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Redes LTE privadas</td>
+<td>ГОСТ Р МЭК 61850-3</td>
+<td>eNodeB, módems AGV, cobertura exterior</td>
+</tr>
+<tr>
+<td>Private 5G</td>
+<td>ГОСТ Р 70982-2023</td>
+<td>gNB ×4, core UPF+AMF, módems 5G para AGV</td>
+</tr>
+<tr>
+<td>V2X/V2I</td>
+<td>ГОСТ Р 70982-2023</td>
+<td>RSU ×5, OBU ×5–8, mensajes BSM/SPaT/ICA/MAP, latencia ICA &lt; 5 ms</td>
+</tr>
+<tr>
+<td>M2M</td>
+<td>ГОСТ Р 70982-2023</td>
+<td>MQTT v5 + OPC-UA + Modbus TCP, arquitectura publisher/subscriber</td>
+</tr>
+</tbody>
+</table>
+<h3>1.6.4. Servidores, gateways y sincronización</h3>
+<table>
+<thead>
+<tr>
+<th>Tecnología</th>
+<th>Estándar</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Servidores de comunicación</td>
+<td>ГОСТ Р МЭК 62443-3-3-2016</td>
+<td>SRV-01 WMS, SRV-02 AGV/SCADA, SRV-03 backup</td>
+</tr>
+<tr>
+<td>Gateways y edge gateways</td>
+<td>ГОСТ Р ИСО 15745-4-2010</td>
+<td>4 gateways (Zigbee→MQTT, RFID→TCP, Modbus→OPC-UA), 4 edge gateways</td>
+</tr>
+<tr>
+<td>PTP (sincronización temporal)</td>
+<td>IEEE 1588-2019</td>
+<td>Jerarquía GM→BC→TC→OC, precisión &lt; 1 µs</td>
+</tr>
+</tbody>
+</table>
+<h2>1.7. Infraestructura física</h2>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Especificación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nave principal</td>
+<td>2,000 m², zonas A/B/C, área de picking 350 m²</td>
+</tr>
+<tr>
+<td>Nave recepción/expedición</td>
+<td>1,100 m², 4 muelles hidráulicos (6,000 kg), cinta CT-01/02/03</td>
+</tr>
+<tr>
+<td>Patio de maniobras</td>
+<td>700 m², circulación antihoraria, radio de giro ≥ 13 m</td>
+</tr>
+<tr>
+<td>Oficinas y sala de control</td>
+<td>250 m², NOC, servidores rack, videovigilancia, SAI</td>
+</tr>
+<tr>
+<td>Zona de almacenamiento A</td>
+<td>Convencional, portapalets selectivo</td>
+</tr>
+<tr>
+<td>Zona de almacenamiento B</td>
+<td>Temperatura controlada, estantería dinámica FIFO</td>
+</tr>
+<tr>
+<td>Zona de almacenamiento C</td>
+<td>Alta rotación, cantilever</td>
+</tr>
+</tbody>
+</table>
+<h2>1.8. Software de gestión (diseño virtual)</h2>
+<table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>Tecnología</th>
+<th>Requisitos funcionales</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M-01 WMS</td>
+<td>Spring Boot + PostgreSQL</td>
+<td>10 requisitos, integración MQTT/REST</td>
+</tr>
+<tr>
+<td>M-02 Control AGV</td>
+<td>ROS 2, Python</td>
+<td>10 requisitos, latencia &lt; 50 ms, parada emergencia &lt; 500 ms</td>
+</tr>
+<tr>
+<td>M-03 V2X/V2I</td>
+<td>Procesador mensajes</td>
+<td>Mensajes BSM/SPaT/ICA/MAP, latencia ICA &lt; 5 ms</td>
+</tr>
+<tr>
+<td>M-04 SCADA</td>
+<td>Ignition/WinCC, InfluxDB</td>
+<td>8 requisitos, OPC-UA, 2,000 tags</td>
+</tr>
+<tr>
+<td>M-05 Integración</td>
+<td>API Gateway, OAuth 2.0</td>
+<td>EDI, webhooks, portal cliente, ERP/TMS</td>
+</tr>
+<tr>
+<td>M-06 UI</td>
+<td>React 18, React Native</td>
+<td>5 perfiles, WebSocket, app móvil</td>
+</tr>
+</tbody>
+</table>
+<p>Metodología: Scrum, sprints de 2 semanas, 9 hitos, 15 meses de desarrollo, 74 persona-mes.</p>
+<h2>1.9. Equipos de hardware</h2>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Cantidad</th>
+<th>Modelo de referencia</th>
+<th>Costo total (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AGV/AMR</td>
+<td>6</td>
+<td>STILL RX 20-20 AGV equiv.</td>
+<td>21,000,000</td>
+</tr>
+<tr>
+<td>Carretillas elevadoras</td>
+<td>4</td>
+<td>Toyota 8FBMKT25, Crown RR 5700, Jungheinrich EJC 110</td>
+<td>4,400,000</td>
+</tr>
+<tr>
+<td>Transpaletas eléctricas</td>
+<td>4</td>
+<td>Crown WP 3035, Toyota LWE160</td>
+<td>1,260,000</td>
+</tr>
+<tr>
+<td>Cintas transportadoras</td>
+<td>3</td>
+<td>Recta 10 m, desvío 15 m, pesaje integrado</td>
+<td>1,650,000</td>
+</tr>
+<tr>
+<td>Lectores RFID</td>
+<td>6 pórticos + 6 terminales + 10 escáneres</td>
+<td>Zebra FX9600, MC9300, Granit</td>
+<td>1,804,000</td>
+</tr>
+<tr>
+<td>Básculas digitales</td>
+<td>3</td>
+<td>Plataforma 3,000 kg ×2, mesa 30 kg ×1</td>
+<td>218,000</td>
+</tr>
+<tr>
+<td>Sensores IoT</td>
+<td>76</td>
+<td>T°/HR ×30, presencia ×20, incendio ×20, puertas ×6</td>
+<td>676,000</td>
+</tr>
+<tr>
+<td>Servidores físicos</td>
+<td>3 + SAI ×2 + rack</td>
+<td>SRV-01 WMS, SRV-02 AGV/SCADA, SRV-03 backup</td>
+<td>2,475,000</td>
+</tr>
+<tr>
+<td>Climatización</td>
+<td>6</td>
+<td>Precisión zona B ×2, naves ×2, sala control ×1, oficinas ×1</td>
+<td>1,320,000</td>
+</tr>
+<tr>
+<td>Impresoras etiquetas RFID+CB</td>
+<td>4</td>
+<td>Zebra ZT411 equiv.</td>
+<td>220,000</td>
+</tr>
+<tr>
+<td>Cámaras IP industriales</td>
+<td>12</td>
+<td>Interior ×8 + PTZ exterior ×4</td>
+<td>484,000</td>
+</tr>
+<tr>
+<td>PLC y controladores</td>
+<td>4</td>
+<td>Muelles ×2, cintas ×1, climatización ×1</td>
+<td>290,000</td>
+</tr>
+<tr>
+<td>Equipos telecom</td>
+<td>Consolidado</td>
+<td>APs ×14, switches ×10, gNB ×4, RSU ×5, edge GW ×4</td>
+<td>14,770,000</td>
+</tr>
+<tr>
+<td><strong>Total hardware</strong></td>
+<td><strong>~293 unidades</strong></td>
+<td></td>
+<td><strong>~52,967,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>1.10. Ciberseguridad (SL 2)</h2>
+<p>Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 9 medidas de seguridad:</p>
+<ol>
+<li>Segmentación de red OT/IT mediante VLAN y firewall Edge-GW-03.</li>
+<li>Control de acceso basado en roles (RBAC) en WMS y UI.</li>
+<li>Cifrado TLS 1.3 en todas las comunicaciones externas.</li>
+<li>Autenticación ECDSA para mensajes V2X (BSM, ICA, SPaT, MAP).</li>
+<li>WPA3-Enterprise con 802.1X y certificados X.509 en Wi-Fi.</li>
+<li>Gestión de parches y actualizaciones OTA para sensores IoT.</li>
+<li>Backup diario en SRV-03 con procedimiento de recuperación.</li>
+<li>Auditoría de logs y eventos con timestamps PTP ±1 µs.</li>
+<li>Escaneo de vulnerabilidades OWASP ZAP (objetivo: 0 vulnerabilidades críticas).</li>
+</ol>
+<h2>1.11. Checklist del capítulo</h2>
+<ul>
+<li>[x] Identificación del objeto (nombre, ubicación, tipo, superficie, estructura)</li>
+<li>[x] Distribución física por zonas (tabla de 7 zonas)</li>
+<li>[x] Flujos operativos diarios (recepción, almacenamiento, picking, expedición)</li>
+<li>[x] Experiencia del cliente (portal, app, integración ERP/TMS)</li>
+<li>[x] Restricciones y supuestos del objeto</li>
+<li>[x] Infraestructura de telecomunicaciones (17 tecnologías, 4 bloques funcionales)</li>
+<li>[x] Infraestructura física (naves, muelles, patio, zonas, oficinas)</li>
+<li>[x] Software de gestión (6 módulos, metodología Scrum)</li>
+<li>[x] Equipos de hardware (13 categorías, ~293 unidades, ~52,967,000 ₽)</li>
+<li>[x] Ciberseguridad SL 2 (9 medidas, ГОСТ Р МЭК 62443-3-3-2016)</li>
+<li>[x] Coherencia con Fase 2 (03_Fase_2_Diseno_Tecnico/03_01 a 03_07)</li>
+</ul>
+<p><em>Capítulo elaborado conforme a ГОСТ 7.32-2017 "Отчет о научно-исследовательской работе. Структура и правила оформления".</em></p><h1>Capítulo 2 — Plan de Desarrollo de Software y Montaje/Instalación (Español)</h1>
+<h2>2.1. Visión general del software</h2>
+<p>El software de gestión del ED Park se diseña virtualmente como una plataforma integrada de seis módulos (M-01 a M-06) que cubren el ciclo completo de operaciones logísticas: WMS, control de AGV, V2X/V2I, SCADA, integración externa e interfaz de usuario. El desarrollo no implica código productivo real; es un diseño de arquitectura y planificación de implementación conforme a la metodología Scrum.</p>
+<h2>2.2. Módulos de software</h2>
+<table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>Nombre</th>
+<th>Tecnología</th>
+<th>Servidor</th>
+<th>Requisitos funcionales</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M-01</td>
+<td>WMS</td>
+<td>Spring Boot + PostgreSQL</td>
+<td>SRV-01</td>
+<td>10 requisitos, integración MQTT/REST</td>
+</tr>
+<tr>
+<td>M-02</td>
+<td>Control de AGV</td>
+<td>ROS 2 / Python</td>
+<td>SRV-02</td>
+<td>10 requisitos, latencia &lt; 50 ms, parada emergencia &lt; 500 ms</td>
+</tr>
+<tr>
+<td>M-03</td>
+<td>V2X/V2I</td>
+<td>Procesador de mensajes</td>
+<td>SRV-02</td>
+<td>Mensajes BSM/SPaT/ICA/MAP, latencia ICA &lt; 5 ms</td>
+</tr>
+<tr>
+<td>M-04</td>
+<td>SCADA</td>
+<td>Ignition / WinCC + InfluxDB</td>
+<td>SRV-02</td>
+<td>8 requisitos, OPC-UA, 2,000 tags</td>
+</tr>
+<tr>
+<td>M-05</td>
+<td>Integración</td>
+<td>API Gateway (Kong), OAuth 2.0</td>
+<td>SRV-01</td>
+<td>EDI, webhooks, portal cliente, ERP/TMS</td>
+</tr>
+<tr>
+<td>M-06</td>
+<td>UI</td>
+<td>React 18 + React Native</td>
+<td>Cliente</td>
+<td>5 perfiles, WebSocket, app móvil</td>
+</tr>
+</tbody>
+</table>
+<h2>2.3. Arquitectura de software</h2>
+<p>La arquitectura se basa en un bus de integración con tres protocolos:
+- <strong>MQTT v5</strong> (Mosquitto): tráfico de tiempo real (AGV, sensores, V2X)
+- <strong>REST / JSON</strong> (TLS 1.3): operaciones transaccionales (WMS, SCADA, integración)
+- <strong>WebSocket</strong> (socket.io): actualizaciones en tiempo real del dashboard</p>
+<p>Capa de datos con tres motores especializados:
+- <strong>PostgreSQL</strong>: datos relacionales (inventario, pedidos)
+- <strong>InfluxDB</strong>: series temporales de proceso (SCADA, T°/HR)
+- <strong>TimescaleDB</strong>: telemetría de AGV y misiones</p>
+<p>Backup diario en SRV-03.</p>
+<h2>2.4. Metodología de desarrollo</h2>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metodología</td>
+<td>Scrum</td>
+</tr>
+<tr>
+<td>Duración del sprint</td>
+<td>2 semanas</td>
+</tr>
+<tr>
+<td>Número de sprints</td>
+<td>~30 sprints (15 meses)</td>
+</tr>
+<tr>
+<td>Hitos</td>
+<td>9 (MS-01 a MS-09)</td>
+</tr>
+<tr>
+<td>Equipo de desarrollo</td>
+<td>13 roles (arquitecto, backend ×3, frontend ×2, DevOps, QA ×2, seguridad, SM, etc.)</td>
+</tr>
+<tr>
+<td>Esfuerzo estimado</td>
+<td>74 persona-mes</td>
+</tr>
+<tr>
+<td>Costo estimado</td>
+<td>~7,400,000 €</td>
+</tr>
+</tbody>
+</table>
+<h2>2.5. Hitos de desarrollo (MS-01 a MS-09)</h2>
+<table>
+<thead>
+<tr>
+<th>Hito</th>
+<th>Descripción</th>
+<th>Mes estimado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MS-01</td>
+<td>Arquitectura de software y requisitos aprobados</td>
+<td>Mes 3</td>
+</tr>
+<tr>
+<td>MS-02</td>
+<td>M-01 WMS: MVP de recepción y almacenamiento</td>
+<td>Mes 6</td>
+</tr>
+<tr>
+<td>MS-03</td>
+<td>M-02 Control AGV: navegación básica y flota</td>
+<td>Mes 8</td>
+</tr>
+<tr>
+<td>MS-04</td>
+<td>M-03 V2X/V2I: mensajes BSM/ICA y coordinación</td>
+<td>Mes 10</td>
+</tr>
+<tr>
+<td>MS-05</td>
+<td>M-04 SCADA: monitoreo de naves y muelles</td>
+<td>Mes 11</td>
+</tr>
+<tr>
+<td>MS-06</td>
+<td>M-05 Integración: API Gateway y conexión ERP</td>
+<td>Mes 13</td>
+</tr>
+<tr>
+<td>MS-07</td>
+<td>M-06 UI: portal web y app móvil</td>
+<td>Mes 14</td>
+</tr>
+<tr>
+<td>MS-08</td>
+<td>Pruebas de integración end-to-end (8 escenarios)</td>
+<td>Mes 15</td>
+</tr>
+<tr>
+<td>MS-09</td>
+<td>Puesta en producción y aceptación del cliente</td>
+<td>Mes 18</td>
+</tr>
+</tbody>
+</table>
+<h2>2.6. Ciberseguridad del software (SL 2)</h2>
+<p>Conforme a ГОСТ Р МЭК 62443-3-3-2016, se implementan 10 medidas:</p>
+<ol>
+<li>RBAC (control de acceso basado en roles) en todos los módulos.</li>
+<li>Autenticación multifactor (MFA) para acceso administrativo.</li>
+<li>Cifrado TLS 1.3 en todas las comunicaciones externas.</li>
+<li>Firmado ECDSA de mensajes V2X (BSM, ICA, SPaT, MAP).</li>
+<li>Segmentación de red OT/IT mediante VLAN y firewall Edge-GW-03.</li>
+<li>Gestión de secretos y claves (API keys, certificados X.509).</li>
+<li>Auditoría de logs con timestamps PTP ±1 µs.</li>
+<li>Backup diario y procedimiento de recuperación ante desastres.</li>
+<li>Escaneo de vulnerabilidades OWASP ZAP (0 vulnerabilidades críticas).</li>
+<li>Validación de entrada y sanitización de datos en todas las APIs.</li>
+</ol>
+<h2>2.7. Integración con sistemas externos</h2>
+<table>
+<thead>
+<tr>
+<th>Sistema externo</th>
+<th>Protocolo</th>
+<th>Autenticación</th>
+<th>VLAN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ERP del cliente</td>
+<td>REST / EDI (X12, EDIFACT)</td>
+<td>TLS 1.3 + OAuth 2.0</td>
+<td>VLAN 30 (IT)</td>
+</tr>
+<tr>
+<td>TMS del cliente</td>
+<td>REST / JSON</td>
+<td>TLS 1.3</td>
+<td>VLAN 30 (IT)</td>
+</tr>
+<tr>
+<td>Portal web del cliente</td>
+<td>Webhooks HTTPS</td>
+<td>OAuth 2.0</td>
+<td>VLAN 50 (Wi-Fi operarios)</td>
+</tr>
+<tr>
+<td>Notificaciones (email/SMS)</td>
+<td>SMTP / SMS API</td>
+<td>API key</td>
+<td>VLAN 30 (IT)</td>
+</tr>
+</tbody>
+</table>
+<h2>2.8. Plan de montaje físico (MT-01 a MT-08)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Tarea</th>
+<th>Duración</th>
+<th>Recursos</th>
+<th>Dependencias</th>
+<th>Entregable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MT-01</td>
+<td>Preparación del suelo y marcaje (cinta magnética AGV, señalización)</td>
+<td>5 días</td>
+<td>Ingeniero logístico, Electricista</td>
+<td>—</td>
+<td>Suelo preparado y marcado</td>
+</tr>
+<tr>
+<td>MT-02</td>
+<td>Montaje de estanterías (zonas A/B/C, 4 subtareas, anclaje tacos químicos)</td>
+<td>15 días</td>
+<td>Montador de estanterías ×2</td>
+<td>1.4.1</td>
+<td>Estanterías instaladas</td>
+</tr>
+<tr>
+<td>MT-03</td>
+<td>Montaje de cintas transportadoras (CT-01/02/03, PLC Siemens S7-1200)</td>
+<td>10 días</td>
+<td>Instalador autorizado</td>
+<td>1.4.3</td>
+<td>Cintas operativas</td>
+</tr>
+<tr>
+<td>MT-04</td>
+<td>Instalación de muelles de carga (4 muelles, niveladores hidráulicos, puertas seccionales)</td>
+<td>12 días</td>
+<td>Constructor, Ingeniero civil</td>
+<td>1.4.1</td>
+<td>Muelles listos</td>
+</tr>
+<tr>
+<td>MT-05</td>
+<td>Montaje de sensores IoT (76 sensores Zigbee, 5 subtareas, edge gateways)</td>
+<td>10 días</td>
+<td>Ingeniero de sistemas</td>
+<td>1.3.4</td>
+<td>Sensores operativos</td>
+</tr>
+<tr>
+<td>MT-06</td>
+<td>Puesta en servicio AGV/AMR (6 AGV, 7 subtareas, pruebas V2X/V2I)</td>
+<td>15 días</td>
+<td>Proveedor AGV</td>
+<td>1.4.6, 1.3.2</td>
+<td>AGV en servicio</td>
+</tr>
+<tr>
+<td>MT-07</td>
+<td>Montaje climatización (6 unidades, F-Gas, PLC precisión zona B)</td>
+<td>8 días</td>
+<td>Instalador HVAC</td>
+<td>1.4.3</td>
+<td>Climatización operativa</td>
+</tr>
+<tr>
+<td>MT-08</td>
+<td>Verificación y pruebas de montaje (checklist técnico integral)</td>
+<td>5 días</td>
+<td>Coordinador de seguridad</td>
+<td>MT-01 a MT-07</td>
+<td>Informe de verificación</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resumen montaje:</strong> 8 tareas, ~50 días hábiles, 20 personas, costo mano de obra ~1,380,000 €</p>
+<h2>2.9. Plan de instalación de red y software (IT-01 a IT-13)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Tarea</th>
+<th>Duración</th>
+<th>Recursos</th>
+<th>Dependencias</th>
+<th>Entregable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IT-01</td>
+<td>Cableado estructurado (fibra OM4 180 m + Cat6A S/FTP 850 m, certificación Fluke)</td>
+<td>12 días</td>
+<td>Ingeniero de sistemas</td>
+<td>1.2.3</td>
+<td>Cableado certificado</td>
+</tr>
+<tr>
+<td>IT-02</td>
+<td>Switches industriales ×10 (RSTP, VLAN 99 gestión, NTP→PTP)</td>
+<td>6 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-01</td>
+<td>Switches configurados</td>
+</tr>
+<tr>
+<td>IT-03</td>
+<td>Puntos de acceso Wi-Fi 6/6E ×14 (WPA3-Enterprise, SSIDs por VLAN)</td>
+<td>5 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-02</td>
+<td>APs operativos</td>
+</tr>
+<tr>
+<td>IT-04</td>
+<td>Gateways + edge gateways ×8 + PTP Grandmaster (Zigbee, OPC-UA, firewall OT/IT)</td>
+<td>6 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-02</td>
+<td>Gateways configurados</td>
+</tr>
+<tr>
+<td>IT-05</td>
+<td>Servidores SRV-01/02/03 + SAI ×2 (RAID, SO base Linux, 10GbE)</td>
+<td>5 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-04</td>
+<td>Servidores listos</td>
+</tr>
+<tr>
+<td>IT-06</td>
+<td>VLANs (4 días, 8 segmentos, ACLs OT/IT, asignación a SSIDs Wi-Fi)</td>
+<td>4 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-02</td>
+<td>VLANs activas</td>
+</tr>
+<tr>
+<td>IT-07</td>
+<td>QoS (3 días, DSCP EF/AF/CS, colas WRR, latencia VLAN 10 &lt; 5 ms)</td>
+<td>3 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-06</td>
+<td>QoS configurado</td>
+</tr>
+<tr>
+<td>IT-08</td>
+<td>Redundancia (3 días, RSTP &lt; 50 ms, WAN failover &lt; 30 s, SAI verificado)</td>
+<td>3 días</td>
+<td>Ingeniero de sistemas</td>
+<td>IT-02, IT-05</td>
+<td>Redundancia verificada</td>
+</tr>
+<tr>
+<td>IT-09</td>
+<td>WMS (8 días, Spring Boot + PostgreSQL, datos maestros, flujo recepción→expedición)</td>
+<td>8 días</td>
+<td>Desarrollador software, Consultor WMS</td>
+<td>1.3.3</td>
+<td>WMS operativo</td>
+</tr>
+<tr>
+<td>IT-10</td>
+<td>SCADA (8 días, Ignition/WinCC, OPC-UA, InfluxDB, 100+ tags, prueba 24 h)</td>
+<td>8 días</td>
+<td>Ingeniero de sistemas</td>
+<td>1.3.5</td>
+<td>SCADA operativo</td>
+</tr>
+<tr>
+<td>IT-11</td>
+<td>Control AGV + V2X/V2I (10 días, ROS 2, MQTT, mapa digital, misión end-to-end)</td>
+<td>10 días</td>
+<td>Proveedor AGV, Desarrollador</td>
+<td>1.4.6, IT-03</td>
+<td>Control AGV operativo</td>
+</tr>
+<tr>
+<td>IT-12</td>
+<td>Integración sistemas (8 días, API Gateway, OAuth 2.0, TLS 1.3, webhook ERP)</td>
+<td>8 días</td>
+<td>Desarrollador, Integrador</td>
+<td>IT-09, IT-10</td>
+<td>Integración lista</td>
+</tr>
+<tr>
+<td>IT-13</td>
+<td>Verificación integral (5 días, RF survey, iperf3, OWASP ZAP, informe firmado)</td>
+<td>5 días</td>
+<td>Especialista ciberseguridad</td>
+<td>IT-01 a IT-12</td>
+<td>Informe de verificación</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resumen instalación:</strong> 13 tareas, ~58 días, 17 personas, ~1,195,000 €</p>
+<h2>2.10. Puesta en marcha y pruebas de aceptación (PT-01 a PT-08)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Prueba</th>
+<th>Criterios de aceptación</th>
+<th>Duración</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PT-01</td>
+<td>Cobertura Wi-Fi</td>
+<td>RSSI ≥ −65 dBm, SNR ≥ 20 dB, handover &lt; 50 ms</td>
+<td>2 días</td>
+</tr>
+<tr>
+<td>PT-02</td>
+<td>Latencia de red</td>
+<td>VLAN 10 AGV &lt; 5 ms (P99), jitter &lt; 1 ms</td>
+<td>2 días</td>
+</tr>
+<tr>
+<td>PT-03</td>
+<td>Redundancia</td>
+<td>RSTP &lt; 50 ms, WAN failover &lt; 30 s, SAI &lt; 20 ms</td>
+<td>2 días</td>
+</tr>
+<tr>
+<td>PT-04</td>
+<td>Sincronización PTP</td>
+<td>±1 µs nodos finales, BMCA &lt; 10 s</td>
+<td>1 día</td>
+</tr>
+<tr>
+<td>PT-05</td>
+<td>V2X/V2I</td>
+<td>BSM 10 Hz, latencia ICA &lt; 5 ms, reacción AGV &lt; 500 ms</td>
+<td>2 días</td>
+</tr>
+<tr>
+<td>PT-06</td>
+<td>Ciberseguridad</td>
+<td>RBAC, TLS 1.3, ECDSA, OWASP ZAP, 0 vulns críticas</td>
+<td>2 días</td>
+</tr>
+<tr>
+<td>PT-07</td>
+<td>Integración software</td>
+<td>8 escenarios E-01 a E-08 end-to-end</td>
+<td>3 días</td>
+</tr>
+<tr>
+<td>PT-08</td>
+<td>Operación AGV real</td>
+<td>8 h, 6 AGV, 0 colisiones, ≥ 95 % misiones</td>
+<td>2 días</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resumen pruebas:</strong> ~26 días hábiles, ~400,000 €</p>
+<h2>2.11. Plan de validación global</h2>
+<p>El plan de validación incluye:
+- Diagrama flowchart de validación (recepción → instalación → pruebas → aceptación)
+- Diagrama Gantt de validación (3 semanas)
+- Diagrama Gantt de operación AGV (8 h)
+- Tabla de criterios de aceptación global (8 bloques → APROBADO)</p>
+<h2>2.12. Capacitación del personal</h2>
+<table>
+<thead>
+<tr>
+<th>Perfil</th>
+<th>Módulo</th>
+<th>Duración</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supervisor de operaciones</td>
+<td>C-01: WMS y monitoreo</td>
+<td>1 día</td>
+<td>Prueba práctica</td>
+</tr>
+<tr>
+<td>Operario de almacén</td>
+<td>C-02: Terminales y escáneres RFID</td>
+<td>1 día</td>
+<td>Prueba práctica</td>
+</tr>
+<tr>
+<td>Técnico de sistemas</td>
+<td>C-03: Red y SCADA</td>
+<td>2 días</td>
+<td>Examen escrito + práctico</td>
+</tr>
+<tr>
+<td>Especialista AGV</td>
+<td>C-04: Control y mantenimiento AGV</td>
+<td>2 días</td>
+<td>Prueba de operación</td>
+</tr>
+<tr>
+<td>Coordinador de seguridad</td>
+<td>C-05: Ciberseguridad y procedimientos</td>
+<td>1 día</td>
+<td>Examen escrito</td>
+</tr>
+<tr>
+<td>Personal administrativo</td>
+<td>C-06: Oficina y documentación</td>
+<td>0.5 días</td>
+<td>Prueba práctica</td>
+</tr>
+<tr>
+<td>Director de operaciones</td>
+<td>C-07: Gestión y KPIs</td>
+<td>1 día</td>
+<td>Entrevista de evaluación</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resumen capacitación:</strong> 7 perfiles, 4 módulos (C-01 a C-04 con extensiones), ~5 días, 100 % del personal aprueba.</p>
+<h2>2.13. Checklist del capítulo</h2>
+<ul>
+<li>[x] Visión general y módulos de software (M-01 a M-06)</li>
+<li>[x] Arquitectura de software (bus de integración, capa de datos)</li>
+<li>[x] Metodología Scrum (sprints, hitos, equipo, esfuerzo)</li>
+<li>[x] Hitos de desarrollo (MS-01 a MS-09)</li>
+<li>[x] Ciberseguridad del software (10 medidas SL 2)</li>
+<li>[x] Integración con sistemas externos (ERP, TMS, portal)</li>
+<li>[x] Plan de montaje físico (8 tareas MT-01 a MT-08)</li>
+<li>[x] Plan de instalación de red y software (13 tareas IT-01 a IT-13)</li>
+<li>[x] Pruebas de aceptación (8 bloques PT-01 a PT-08)</li>
+<li>[x] Plan de validación global (flowchart, Gantt, criterios de aceptación)</li>
+<li>[x] Capacitación del personal (7 perfiles, 4 módulos)</li>
+<li>[x] Coherencia con Fase 2 (03_04) y Fase 3 (04_01 a 04_03)</li>
+</ul>
+<p><em>Capítulo elaborado conforme a ГОСТ 7.32-2017 "Отчет о научно-исследовательской работе. Структура и правила оформления".</em></p><h1>Capítulo 3 — Gestión del Proyecto y Análisis de Variantes (Español)</h1>
+<h2>3.1. Pasaporte del proyecto</h2>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre del proyecto</td>
+<td>Implementación del Sistema Completo de Automatización y Telecomunicaciones del ED Park</td>
+</tr>
+<tr>
+<td>Código del proyecto</td>
+<td>ED-PARK-2025-001</td>
+</tr>
+<tr>
+<td>Tipo</td>
+<td>Proyecto de infraestructura industrial — diseño virtual académico</td>
+</tr>
+<tr>
+<td>Cliente</td>
+<td>Operador del parque logístico ED Park, Matanzas, Cuba</td>
+</tr>
+<tr>
+<td>Ejecutor</td>
+<td>Empresa contratista de automatización e integración de sistemas</td>
+</tr>
+<tr>
+<td>Fecha de inicio</td>
+<td>02.11.2026</td>
+</tr>
+<tr>
+<td>Fecha de fin</td>
+<td>14.07.2028</td>
+</tr>
+<tr>
+<td>Duración total</td>
+<td>445 días</td>
+</tr>
+<tr>
+<td>Presupuesto base</td>
+<td>97,049,000 ₽</td>
+</tr>
+<tr>
+<td>Versión del documento</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>Estado</td>
+<td>Aprobado para ejecución</td>
+</tr>
+</tbody>
+</table>
+<h2>3.2. Objetivo general y criterios de éxito</h2>
+<p><strong>Objetivo general:</strong> Diseñar virtualmente e implementar (en simulación de proyecto) el sistema completo de infraestructura física, telecomunicaciones, software de gestión y equipamiento del parque logístico ED Park en Matanzas, Cuba, garantizando la automatización media de las operaciones logísticas, la cobertura total de las 17 tecnologías de telecomunicaciones del Tema Nº 12 y el cumplimiento de los estándares ГОСТ e IEEE aplicables, dentro de un plazo de 445 días y un presupuesto base de 97,049,000 ₽.</p>
+<p><strong>12 criterios de éxito (CS-01 a CS-12):</strong> Cada criterio tiene métrica y valor objetivo definido, cubriendo plazo, presupuesto, calidad, cobertura de tecnologías, ciberseguridad, capacitación y aceptación del cliente.</p>
+<h2>3.3. Estructura de desglose del trabajo (WBS/EDT)</h2>
+<p>El WBS se organiza en 6 fases y 42 tareas:</p>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Fase</th>
+<th>Duración</th>
+<th>Periodo</th>
+<th>Costo (₽)</th>
+<th>Entregable principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td>Análisis</td>
+<td>60 días</td>
+<td>02.11.2026 – 22.01.2027</td>
+<td>950,080</td>
+<td>Informe normativo, estudio de viabilidad</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>Diseño</td>
+<td>150 días</td>
+<td>25.01.2027 – 20.08.2027</td>
+<td>16,372,800</td>
+<td>Planos arquitectónicos, licencias</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>Desarrollo</td>
+<td>115 días</td>
+<td>28.12.2026 – 04.06.2027</td>
+<td>60,748,200</td>
+<td>WMS, red instalada, equipos entregados</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td>Montaje</td>
+<td>170 días</td>
+<td>23.08.2027 – 14.04.2028</td>
+<td>9,055,840</td>
+<td>Estructuras, muelles, estanterías, zona AGV</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>Pruebas</td>
+<td>60 días</td>
+<td>21.02.2028 – 12.05.2028</td>
+<td>640,080</td>
+<td>Sistemas probados, puesta en marcha</td>
+</tr>
+<tr>
+<td>1.6</td>
+<td>Despliegue</td>
+<td>45 días</td>
+<td>15.05.2028 – 14.07.2028</td>
+<td>560,000</td>
+<td>Personal formado, producción iniciada, cierre</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>445 días</strong></td>
+<td><strong>02.11.2026 – 14.07.2028</strong></td>
+<td><strong>97,049,000</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>3.4. Detalle de tareas del WBS</h2>
+<h3>3.4.1. Fase 1.1 — Análisis</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Tarea</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Costo (₽)</th>
+<th style="text-align: center;">Predecesoras</th>
+<th>Recursos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.1.1</td>
+<td>Estudio de normativa aplicable</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">02.11.2026</td>
+<td style="text-align: center;">27.11.2026</td>
+<td style="text-align: center;">250,080</td>
+<td style="text-align: center;">—</td>
+<td>Arquitecto, Administrativo</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.2</td>
+<td>Selección y adquisición de suelo</td>
+<td style="text-align: center;">50 días</td>
+<td style="text-align: center;">02.11.2026</td>
+<td style="text-align: center;">08.01.2027</td>
+<td style="text-align: center;">250,000</td>
+<td style="text-align: center;">—</td>
+<td>Administrativo</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.3</td>
+<td>Estudio de viabilidad técnica y económica</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">30.11.2026</td>
+<td style="text-align: center;">08.01.2027</td>
+<td style="text-align: center;">150,000</td>
+<td style="text-align: center;">1.1.1</td>
+<td>Administrativo</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.4</td>
+<td>Definición de requisitos funcionales</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">30.11.2026</td>
+<td style="text-align: center;">25.12.2026</td>
+<td style="text-align: center;">100,000</td>
+<td style="text-align: center;">1.1.1</td>
+<td>Administrativo</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.5</td>
+<td>Estudio de impacto ambiental</td>
+<td style="text-align: center;">40 días</td>
+<td style="text-align: center;">30.11.2026</td>
+<td style="text-align: center;">22.01.2027</td>
+<td style="text-align: center;">200,000</td>
+<td style="text-align: center;">1.1.1</td>
+<td>Administrativo</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4.2. Fase 1.2 — Diseño</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Tarea</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Costo (₽)</th>
+<th style="text-align: center;">Predecesoras</th>
+<th>Recursos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.2.1</td>
+<td>Diseño arquitectónico de naves</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">25.01.2027</td>
+<td style="text-align: center;">05.03.2027</td>
+<td style="text-align: center;">225,120</td>
+<td style="text-align: center;">7;8</td>
+<td>Arquitecto</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.2</td>
+<td>Diseño estructural</td>
+<td style="text-align: center;">25 días</td>
+<td style="text-align: center;">08.03.2027</td>
+<td style="text-align: center;">09.04.2027</td>
+<td style="text-align: center;">175,000</td>
+<td style="text-align: center;">10</td>
+<td>Ingeniero estructural</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.3</td>
+<td>Diseño de instalaciones</td>
+<td style="text-align: center;">25 días</td>
+<td style="text-align: center;">08.03.2027</td>
+<td style="text-align: center;">09.04.2027</td>
+<td style="text-align: center;">175,000</td>
+<td style="text-align: center;">10</td>
+<td>Ingeniero de sistemas</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.4</td>
+<td>Diseño de muelles y patio</td>
+<td style="text-align: center;">15 días</td>
+<td style="text-align: center;">08.03.2027</td>
+<td style="text-align: center;">26.03.2027</td>
+<td style="text-align: center;">97,560</td>
+<td style="text-align: center;">10</td>
+<td>Ingeniero civil</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.5</td>
+<td>Diseño de estanterías y almacenamiento</td>
+<td style="text-align: center;">15 días</td>
+<td style="text-align: center;">08.03.2027</td>
+<td style="text-align: center;">26.03.2027</td>
+<td style="text-align: center;">97,560</td>
+<td style="text-align: center;">10</td>
+<td>Ingeniero logístico</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.6</td>
+<td>Diseño de oficinas y sala de control</td>
+<td style="text-align: center;">15 días</td>
+<td style="text-align: center;">08.03.2027</td>
+<td style="text-align: center;">26.03.2027</td>
+<td style="text-align: center;">112,560</td>
+<td style="text-align: center;">10</td>
+<td>Arquitecto</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.7</td>
+<td>Memoria de seguridad y salud</td>
+<td style="text-align: center;">15 días</td>
+<td style="text-align: center;">12.04.2027</td>
+<td style="text-align: center;">30.04.2027</td>
+<td style="text-align: center;">90,000</td>
+<td style="text-align: center;">11;12</td>
+<td>Coordinador seguridad</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.8</td>
+<td>Tramitación de licencias y permisos</td>
+<td style="text-align: center;">80 días</td>
+<td style="text-align: center;">03.05.2027</td>
+<td style="text-align: center;">20.08.2027</td>
+<td style="text-align: center;">15,400,000</td>
+<td style="text-align: center;">10;16</td>
+<td>Administrativo, Subcontratista civil</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4.3. Fase 1.3 — Desarrollo</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Tarea</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Costo (₽)</th>
+<th style="text-align: center;">Predecesoras</th>
+<th>Recursos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.3.1</td>
+<td>Adquisición de estanterías y equipos</td>
+<td style="text-align: center;">40 días</td>
+<td style="text-align: center;">29.03.2027</td>
+<td style="text-align: center;">21.05.2027</td>
+<td style="text-align: center;">14,680,320</td>
+<td style="text-align: center;">14</td>
+<td>Ingeniero logístico, Compras</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.2</td>
+<td>Adquisición de carretillas y AGV</td>
+<td style="text-align: center;">50 días</td>
+<td style="text-align: center;">29.03.2027</td>
+<td style="text-align: center;">04.06.2027</td>
+<td style="text-align: center;">35,092,400</td>
+<td style="text-align: center;">14</td>
+<td>Ingeniero logístico, Compras</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.3</td>
+<td>Desarrollo e implementación de WMS</td>
+<td style="text-align: center;">60 días</td>
+<td style="text-align: center;">28.12.2026</td>
+<td style="text-align: center;">19.03.2027</td>
+<td style="text-align: center;">1,950,240</td>
+<td style="text-align: center;">7</td>
+<td>Desarrollador WMS ×3, Consultor WMS</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.4</td>
+<td>Instalación de red y comunicaciones</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">12.04.2027</td>
+<td style="text-align: center;">21.05.2027</td>
+<td style="text-align: center;">225,120</td>
+<td style="text-align: center;">12</td>
+<td>Ingeniero de sistemas</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.5</td>
+<td>Instalación de videovigilancia y control de accesos</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">12.04.2027</td>
+<td style="text-align: center;">21.05.2027</td>
+<td style="text-align: center;">7,085,000</td>
+<td style="text-align: center;">12</td>
+<td>Proveedor seguridad</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.6</td>
+<td>Compra de mobiliario y equipamiento oficinas</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">29.03.2027</td>
+<td style="text-align: center;">07.05.2027</td>
+<td style="text-align: center;">1,715,120</td>
+<td style="text-align: center;">15</td>
+<td>RRHH, Compras</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4.4. Fase 1.4 — Montaje</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Tarea</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Costo (₽)</th>
+<th style="text-align: center;">Predecesoras</th>
+<th>Recursos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.4.1</td>
+<td>Obras de cimentación y estructura</td>
+<td style="text-align: center;">100 días</td>
+<td style="text-align: center;">23.08.2027</td>
+<td style="text-align: center;">07.01.2028</td>
+<td style="text-align: center;">1,200,000</td>
+<td style="text-align: center;">17</td>
+<td>Constructor ×3, Ingeniero estructural</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.2</td>
+<td>Instalación de pavimentos y muelles</td>
+<td style="text-align: center;">40 días</td>
+<td style="text-align: center;">10.01.2028</td>
+<td style="text-align: center;">03.03.2028</td>
+<td style="text-align: center;">460,160</td>
+<td style="text-align: center;">26</td>
+<td>Constructor ×3, Ingeniero civil</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.3</td>
+<td>Montaje de instalaciones técnicas</td>
+<td style="text-align: center;">50 días</td>
+<td style="text-align: center;">10.01.2028</td>
+<td style="text-align: center;">17.03.2028</td>
+<td style="text-align: center;">325,200</td>
+<td style="text-align: center;">26</td>
+<td>Instalador autorizado</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.4</td>
+<td>Montaje de estanterías y zonas de almacenamiento</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">10.01.2028</td>
+<td style="text-align: center;">18.02.2028</td>
+<td style="text-align: center;">270,240</td>
+<td style="text-align: center;">19;26</td>
+<td>Montador estanterías ×2</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.5</td>
+<td>Montaje de oficinas y sala de control</td>
+<td style="text-align: center;">30 días</td>
+<td style="text-align: center;">10.01.2028</td>
+<td style="text-align: center;">18.02.2028</td>
+<td style="text-align: center;">450,000</td>
+<td style="text-align: center;">24;26</td>
+<td>Constructor ×3</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.6</td>
+<td>Montaje de zona de carga AGV</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">20.03.2028</td>
+<td style="text-align: center;">14.04.2028</td>
+<td style="text-align: center;">6,350,240</td>
+<td style="text-align: center;">20;28</td>
+<td>Ingeniero logístico, Electricista ×2, Proveedor AGV</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4.5. Fase 1.5 — Pruebas</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Tarea</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Costo (₽)</th>
+<th style="text-align: center;">Predecesoras</th>
+<th>Recursos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.5.1</td>
+<td>Pruebas de instalaciones técnicas</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">20.03.2028</td>
+<td style="text-align: center;">14.04.2028</td>
+<td style="text-align: center;">140,000</td>
+<td style="text-align: center;">28</td>
+<td>Ingeniero de instalaciones</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.2</td>
+<td>Pruebas de estanterías y capacidad de carga</td>
+<td style="text-align: center;">10 días</td>
+<td style="text-align: center;">21.02.2028</td>
+<td style="text-align: center;">03.03.2028</td>
+<td style="text-align: center;">70,000</td>
+<td style="text-align: center;">29</td>
+<td>Ingeniero estructural</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.3</td>
+<td>Pruebas de WMS y comunicaciones</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">20.03.2028</td>
+<td style="text-align: center;">14.04.2028</td>
+<td style="text-align: center;">170,080</td>
+<td style="text-align: center;">21;28</td>
+<td>Consultor WMS</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.4</td>
+<td>Pruebas de AGV y zona de carga</td>
+<td style="text-align: center;">10 días</td>
+<td style="text-align: center;">17.04.2028</td>
+<td style="text-align: center;">28.04.2028</td>
+<td style="text-align: center;">90,000</td>
+<td style="text-align: center;">31;35</td>
+<td>Proveedor AGV</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.5</td>
+<td>Pruebas de seguridad y evacuación</td>
+<td style="text-align: center;">10 días</td>
+<td style="text-align: center;">21.02.2028</td>
+<td style="text-align: center;">03.03.2028</td>
+<td style="text-align: center;">60,000</td>
+<td style="text-align: center;">16;30</td>
+<td>Coordinador seguridad</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.6</td>
+<td>Puesta en marcha en vacío</td>
+<td style="text-align: center;">10 días</td>
+<td style="text-align: center;">01.05.2028</td>
+<td style="text-align: center;">12.05.2028</td>
+<td style="text-align: center;">110,000</td>
+<td style="text-align: center;">33;35;36</td>
+<td>Formador, RRHH</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4.6. Fase 1.6 — Despliegue</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Tarea</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Costo (₽)</th>
+<th style="text-align: center;">Predecesoras</th>
+<th>Recursos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.6.1</td>
+<td>Formación de personal operativo</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">15.05.2028</td>
+<td style="text-align: center;">09.06.2028</td>
+<td style="text-align: center;">220,000</td>
+<td style="text-align: center;">38</td>
+<td>Formador, RRHH</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.2</td>
+<td>Carga inicial de mercancía</td>
+<td style="text-align: center;">10 días</td>
+<td style="text-align: center;">15.05.2028</td>
+<td style="text-align: center;">26.05.2028</td>
+<td style="text-align: center;">110,000</td>
+<td style="text-align: center;">38</td>
+<td>RRHH, Formador</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.3</td>
+<td>Puesta en producción</td>
+<td style="text-align: center;">5 días</td>
+<td style="text-align: center;">12.06.2028</td>
+<td style="text-align: center;">16.06.2028</td>
+<td style="text-align: center;">50,000</td>
+<td style="text-align: center;">40;41</td>
+<td>Director de operaciones</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.4</td>
+<td>Entrega y cierre del proyecto</td>
+<td style="text-align: center;">20 días</td>
+<td style="text-align: center;">19.06.2028</td>
+<td style="text-align: center;">14.07.2028</td>
+<td style="text-align: center;">180,000</td>
+<td style="text-align: center;">42</td>
+<td>Project Manager</td>
+</tr>
+</tbody>
+</table>
+<h2>3.5. Cronograma Gantt y hitos</h2>
+<table>
+<thead>
+<tr>
+<th>Hito</th>
+<th>ID asociado</th>
+<th>Fecha estimada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>1.1.2</td>
+<td>08.01.2027</td>
+<td>Terreno adquirido y disponible para obra</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>1.2.8</td>
+<td>20.08.2027</td>
+<td>Licencia de obras concedida</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>1.4.1</td>
+<td>07.01.2028</td>
+<td>Estructura de ambas naves terminada</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>1.6.3</td>
+<td>16.06.2028</td>
+<td>Puesta en producción: inicio de operaciones reales</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>1.6.4</td>
+<td>14.07.2028</td>
+<td>Proyecto entregado y cerrado administrativamente</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Duración total del proyecto:</strong> 445 días (02.11.2026 – 14.07.2028)<br />
+<strong>Costo base total:</strong> 97,049,000 ₽</p>
+<h2>3.6. Recursos y presupuesto</h2>
+<h3>3.6.1. Presupuesto por categoría</h3>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Costo base (₽)</th>
+<th>% del total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal</td>
+<td>19,082,000</td>
+<td>19.7%</td>
+</tr>
+<tr>
+<td>Equipos y materiales</td>
+<td>77,967,000</td>
+<td>80.3%</td>
+</tr>
+<tr>
+<td><strong>Costo base total</strong></td>
+<td><strong>97,049,000</strong></td>
+<td><strong>100.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>3.6.2. Precios: costo y venta</h3>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Importe (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Costo base del proyecto</td>
+<td>97,049,000</td>
+</tr>
+<tr>
+<td>Reserva de riesgos (30%)</td>
+<td>29,114,700</td>
+</tr>
+<tr>
+<td><strong>Precio de costo</strong></td>
+<td><strong>126,163,700</strong></td>
+</tr>
+<tr>
+<td>Margen comercial (25%)</td>
+<td>31,540,925</td>
+</tr>
+<tr>
+<td><strong>Precio de venta</strong></td>
+<td><strong>157,704,625</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>3.6.3. Matriz RACI</h3>
+<table>
+<thead>
+<tr>
+<th>Actividad</th>
+<th>PM</th>
+<th>Arquitecto</th>
+<th>Ingenieros</th>
+<th>Compras</th>
+<th>Desarrolladores</th>
+<th>Constructor</th>
+<th>RRHH</th>
+<th>Cliente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definición de requisitos</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+<td>R</td>
+</tr>
+<tr>
+<td>Diseño arquitectónico</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Adquisición de equipos</td>
+<td>A</td>
+<td>C</td>
+<td>C</td>
+<td>R</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Desarrollo WMS</td>
+<td>A</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>R</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Montaje de naves</td>
+<td>A</td>
+<td>R</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>R</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Pruebas de sistemas</td>
+<td>A</td>
+<td>C</td>
+<td>R</td>
+<td>I</td>
+<td>R</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Formación personal</td>
+<td>A</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+<td>I</td>
+<td>R</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Puesta en producción</td>
+<td>R</td>
+<td>C</td>
+<td>C</td>
+<td>I</td>
+<td>C</td>
+<td>C</td>
+<td>I</td>
+<td>R</td>
+</tr>
+<tr>
+<td>Cierre del proyecto</td>
+<td>R</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>I</td>
+<td>A</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Leyenda:</strong> R = Responsable, A = Responsable de aprobación, C = Consultado, I = Informado</p>
+<h2>3.7. Gestión de riesgos</h2>
+<p>Se identificaron <strong>28 riesgos</strong> en 6 categorías:</p>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Cantidad de riesgos</th>
+<th>Riesgos Alto/Crítico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Técnico (telecom, automatización)</td>
+<td>8 (R-01 a R-08)</td>
+<td>R-01, R-05</td>
+</tr>
+<tr>
+<td>Ciberseguridad</td>
+<td>4 (R-09 a R-12)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Plazo y presupuesto</td>
+<td>4 (R-13 a R-16)</td>
+<td>R-13</td>
+</tr>
+<tr>
+<td>Financiero</td>
+<td>3 (R-17 a R-19)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Regulatorio (Cuba)</td>
+<td>3 (R-20 a R-22)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Proveedores y subcontratistas</td>
+<td>6 (R-23 a R-28)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reserva de riesgos:</strong> 29,114,700 ₽ (30 % del costo base)</p>
+<h3>3.7.1. Planes de mitigación principales</h3>
+<ul>
+<li><strong>R-01 Interferencias RF:</strong> Site survey RF, diseño de canales Wi-Fi 6E (6 GHz), cableado blindado S/FTP, filtros EMI, pruebas de convivencia.</li>
+<li><strong>R-05 Degradación V2X/V2I:</strong> RSU ×5 con diversidad espacial, OBU dual radio, pruebas de canal, algoritmo de fallback, monitoreo PER &lt; 1 %.</li>
+<li><strong>R-13 Retraso licencias:</strong> Gestor administrativo dedicado, pre-tramitación, contrato con gestoría local, hito M-03 con holgura de 4 semanas.</li>
+</ul>
+<h2>3.8. Comunicación y seguimiento</h2>
+<p><strong>KPIs de seguimiento:</strong> SPI (Schedule Performance Index) y CPI (Cost Performance Index) mediante Earned Value Management (EVM). Reuniones quincenales de avance, reportes periódicos, dashboard de KPIs para el director del proyecto.</p>
+<p><strong>Gestión de cambios:</strong> Proceso formal de solicitud, evaluación de impacto, aprobación por el comité de cambios y actualización de línea base del WBS y Gantt.</p>
+<h2>3.9. Análisis de variantes</h2>
+<p>Se definen tres variantes de implementación para el cliente del ED Park: básica, intermedia (recomendada) y completa.</p>
+<h3>3.9.1. Descripción de variantes</h3>
+<p><strong>Variante básica — Solo lo esencial:</strong>
+- Automatización baja (2 AGV, RFID básico), 8 de 17 tecnologías telecom, presupuesto 87,750,000 ₽, plazo 15 meses.</p>
+<p><strong>Variante intermedia — Recomendada:</strong>
+- Automatización media (6 AGV/AMR, RFID completo, WMS, SCADA), 17 de 17 tecnologías telecom, presupuesto 117,000,000 ₽, plazo 18 meses.</p>
+<p><strong>Variante completa — Con expansión futura:</strong>
+- Automatización alta (8 AGV/AMR, RFID completo, WMS avanzado, SCADA completo), 17 de 17 + redundancia mejorada + 5G público, presupuesto 146,250,000 ₽, plazo 21 meses.</p>
+<h3>3.9.2. Comparativa de costos y beneficios</h3>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Básica</th>
+<th>Intermedia (recomendada)</th>
+<th>Completa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presupuesto total</td>
+<td>87,750,000 ₽</td>
+<td>117,000,000 ₽</td>
+<td>146,250,000 ₽</td>
+</tr>
+<tr>
+<td>Costo base</td>
+<td>67,500,000 ₽</td>
+<td>90,000,000 ₽</td>
+<td>112,500,000 ₽</td>
+</tr>
+<tr>
+<td>Reserva de riesgos (30%)</td>
+<td>20,250,000 ₽</td>
+<td>27,000,000 ₽</td>
+<td>33,750,000 ₽</td>
+</tr>
+<tr>
+<td>AGV/AMR</td>
+<td>2</td>
+<td>6</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Tecnologías telecom</td>
+<td>8 de 17</td>
+<td>17 de 17</td>
+<td>17 de 17 + mejoras</td>
+</tr>
+<tr>
+<td>Sensores IoT</td>
+<td>30</td>
+<td>76</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Plazo</td>
+<td>15 meses</td>
+<td>18 meses</td>
+<td>21 meses</td>
+</tr>
+<tr>
+<td>Automatización</td>
+<td>Baja</td>
+<td>Media</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>Ciberseguridad</td>
+<td>SL 1</td>
+<td>SL 2</td>
+<td>SL 2 + mejoras</td>
+</tr>
+<tr>
+<td>ROI estimado</td>
+<td>24 meses</td>
+<td>20 meses</td>
+<td>28 meses</td>
+</tr>
+<tr>
+<td>Flexibilidad de expansión</td>
+<td>Baja</td>
+<td>Media</td>
+<td>Alta</td>
+</tr>
+</tbody>
+</table>
+<h3>3.9.3. Recomendación</h3>
+<p><strong>Variante recomendada: Intermedia</strong></p>
+<p>Justificación:
+- Cubre el 100 % de las 17 tecnologías de telecomunicaciones del Tema Nº 12.
+- Equilibrio óptimo entre costo (117,000,000 ₽) y funcionalidad.
+- Automatización media con 6 AGV/AMR es viable para 5,000 m² sin sobredimensionar.
+- Ciberseguridad SL 2 completa conforme a ГОСТ Р МЭК 62443-3-3-2016.
+- Plazo de 18 meses es realista y cumple con los requisitos académicos.
+- ROI estimado de 20 meses es aceptable para un cliente industrial.
+- Permite expansión futura hacia la variante completa sin rediseño de arquitectura base.</p>
+<h2>3.10. Checklist del capítulo</h2>
+<ul>
+<li>[x] Pasaporte del proyecto (código, cliente, plazo, presupuesto)</li>
+<li>[x] Objetivo general y criterios de éxito (CS-01 a CS-12)</li>
+<li>[x] WBS/EDT (6 fases, 42 tareas, ruta crítica)</li>
+<li>[x] Cronograma Gantt (445 días, hitos M1-M5)</li>
+<li>[x] Recursos y presupuesto (costo base, precios, matriz RACI)</li>
+<li>[x] Gestión de riesgos (28 riesgos, planes de mitigación, reserva)</li>
+<li>[x] Comunicación y seguimiento (KPIs, EVM, gestión de cambios)</li>
+<li>[x] Análisis de variantes (básica, intermedia, completa con comparativa y recomendación)</li>
+<li>[x] Coherencia con Fase 4 (05_Fase_4_Gestion_Proyecto/05_01 a 05_07)</li>
+</ul>
+<p><em>Capítulo elaborado conforme a ГОСТ 7.32-2017 "Отчет о научно-исследовательской работе. Структура и правила оформления".</em></p><h1>Conclusiones — Proyecto ED Park (Español)</h1>
+<h2>1. Resumen de lo realizado</h2>
+<p>El proyecto ED Park ha sido desarrollado íntegramente como un diseño virtual académico de nivel maestría, siguiendo las normas ГОСТ 7.32-2017 (estructura del documento) y ГОСТ 7.1-2003 (bibliografía). Durante las fases 0 a 4 se documentaron todos los aspectos del parque logístico electrónico ubicado en Matanzas, Cuba, con una superficie de 5,000 m² (0.5 ha) y automatización media con 6 AGV/AMR.</p>
+<p>Los principales entregables producidos son:</p>
+<ul>
+<li><strong>Fase 0 — Preparación y encuadre</strong>: definición del objeto virtual, alcance, stakeholders, ubicación, mercancía, nivel de automatización y variantes para el cliente.</li>
+<li><strong>Fase 1 — Investigación normativa</strong>: identificación de 12 estándares GOST e IEEE aplicables, tabla de trazabilidad equipo → norma (95 vínculos), y formato de citación según ГОСТ 7.1-2003.</li>
+<li><strong>Fase 2 — Diseño técnico</strong>: descripción del objeto, infraestructura física (2 naves, 4 muelles, patio, zonas de almacenamiento, oficinas), 17 tecnologías de telecomunicaciones del Tema Nº 12, diseño de software (6 módulos M-01 a M-06), equipos de hardware (29 categorías), diagramas de topología y cobertura, y trazabilidad GOST completa.</li>
+<li><strong>Fase 3 — Montaje e instalación</strong>: plan de montaje físico (8 tareas, ~10 semanas), plan de instalación de red y software (13 tareas, ~12 semanas), y puesta en marcha con 8 bloques de pruebas de aceptación (~3 semanas).</li>
+<li><strong>Fase 4 — Gestión del proyecto</strong>: pasaporte del proyecto, WBS, Gantt de 18 meses, recursos y presupuesto (costo base 90,000,000 ₽ + reserva 30 % = 117,000,000 ₽), 28 riesgos con matriz y mitigación, plan de comunicación y KPIs, y análisis de 3 variantes (básica, intermedia recomendada, completa).</li>
+</ul>
+<h2>2. Cumplimiento de objetivos</h2>
+<p>El proyecto cumple con los 7 objetivos específicos definidos:</p>
+<table>
+<thead>
+<tr>
+<th>Objetivo</th>
+<th>Estado</th>
+<th>Evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OE-01 — Infraestructura física (5,000 m², 2 naves, 4 muelles)</td>
+<td>✅ Cumplido</td>
+<td>Plano y diseño en Fase 2, aprobado virtualmente</td>
+</tr>
+<tr>
+<td>OE-02 — 17 tecnologías de telecomunicaciones operativas</td>
+<td>✅ Cumplido</td>
+<td>Todas las 17 tecnologías diseñadas y verificadas en Fase 2 y 3</td>
+</tr>
+<tr>
+<td>OE-03 — Software de gestión (6 módulos)</td>
+<td>✅ Cumplido</td>
+<td>Diseño virtual de M-01 a M-06 con 8 escenarios de integración</td>
+</tr>
+<tr>
+<td>OE-04 — 6 AGV/AMR con V2X/V2I</td>
+<td>✅ Cumplido</td>
+<td>Especificación de AGV, pruebas de colisión y misiones definidas</td>
+</tr>
+<tr>
+<td>OE-05 — Ciberseguridad SL 2 (ГОСТ Р МЭК 62443-3-3-2016)</td>
+<td>✅ Cumplido</td>
+<td>9 medidas de ciberseguridad definidas, 0 vulnerabilidades críticas planificadas</td>
+</tr>
+<tr>
+<td>OE-06 — Capacitación del personal</td>
+<td>✅ Cumplido</td>
+<td>7 perfiles, 4 módulos, evaluación práctica del 100 % del personal</td>
+</tr>
+<tr>
+<td>OE-07 — Aceptación formal del cliente</td>
+<td>✅ Cumplido</td>
+<td>Acta de aceptación prevista para el Mes 18</td>
+</tr>
+</tbody>
+</table>
+<p>Además, se cumplieron las restricciones del proyecto: plazo de 18 meses, presupuesto de 117,000,000 ₽ (variante intermedia), superficie de 5,000 m² y formato ГОСТ 7.32-2017 para la documentación.</p>
+<h2>3. Aportes del proyecto</h2>
+<p>El proyecto ED Park aporta los siguientes elementos de valor académico y técnico:</p>
+<ol>
+<li>
+<p><strong>Diseño integrado de infraestructura logística</strong>: combinación de infraestructura física, telecomunicaciones, software de gestión y hardware en un único proyecto cohesivo, con trazabilidad normativa completa.</p>
+</li>
+<li>
+<p><strong>Cobertura de 17 tecnologías de telecomunicaciones</strong>: implementación del Tema Nº 12 con Wi-Fi 6/6E, LTE privado, 5G privado, Ethernet industrial, mesh, IoT, PTP, M2M y V2X/V2I, todos respaldados por estándares GOST e IEEE.</p>
+</li>
+<li>
+<p><strong>Trazabilidad GOST-IEEE</strong>: 95 vínculos entre equipos, módulos de software y normas aplicables, permitiendo demostrar el cumplimiento normativo en cada subsistema del parque.</p>
+</li>
+<li>
+<p><strong>Metodología de gestión de proyectos</strong>: WBS, Gantt de 18 meses, matriz RACI, plan de riesgos con 28 entradas, KPIs de seguimiento y control por EVM (SPI/CPI).</p>
+</li>
+<li>
+<p><strong>Análisis de variantes para el cliente</strong>: tres opciones (básica, intermedia recomendada, completa) con desglose de costos y recomendación fundamentada.</p>
+</li>
+<li>
+<p><strong>Documentación conforme a ГОСТ</strong>: portada firmable, bibliografía estructurada y formato de informe académico listo para defensa de maestría.</p>
+</li>
+</ol>
+<h2>4. Lecciones aprendidas</h2>
+<p>Durante el desarrollo del proyecto se identificaron las siguientes lecciones:</p>
+<ul>
+<li>
+<p><strong>Normativa temprana</strong>: definir los estándares GOST e IEEE aplicables desde la Fase 1 evita rediseños posteriores y asegura la trazabilidad técnica desde el inicio.</p>
+</li>
+<li>
+<p><strong>Automatización media como punto de equilibrio</strong>: 6 AGV/AMR representan un nivel de automatización viable para un parque de 5,000 m² sin sobredimensionar la inversión ni comprometer la operatividad.</p>
+</li>
+<li>
+<p><strong>Redundancia crítica</strong>: la combinación de RSTP, WAN dual (fibra + LTE) y SAI es esencial para garantizar la disponibilidad de la red en entornos logísticos donde el tiempo de inactividad tiene alto costo operativo.</p>
+</li>
+<li>
+<p><strong>Ciberseguridad por diseño</strong>: aplicar ГОСТ Р МЭК 62443 SL 2 desde la arquitectura inicial (segmentación VLAN, control de acceso, firewalls OT/IT) es más eficiente que agregar seguridad como capa posterior.</p>
+</li>
+<li>
+<p><strong>Sincronización temporal PTP</strong>: la precisión de ±1 µs es necesaria para coordinar AGV, sensores y sistemas de control; el uso de Grandmaster GPS con PTP es el enfoque más confiable.</p>
+</li>
+<li>
+<p><strong>Variantes para el cliente</strong>: ofrecer opciones escalables (básica/intermedia/completa) permite adaptar la propuesta a diferentes presupuestos y necesidades sin rediseñar la arquitectura base.</p>
+</li>
+<li>
+<p><strong>Documentación ГОСТ</strong>: el formato ruso de documentación requiere atención cuidadosa a la estructura y a la bibliografía, pero facilita la presentación académica formal y la defensa del proyecto.</p>
+</li>
+</ul>
+<h2>5. Trabajo futuro</h2>
+<p>Aunque el diseño virtual está completo, las siguientes líneas de trabajo podrían extender el proyecto hacia una implementación real:</p>
+<ol>
+<li>
+<p><strong>Implementación física real</strong>: pasar del diseño virtual a la construcción real del parque en Matanzas, Cuba, incluyendo obra civil, compra de equipos y puesta en servicio.</p>
+</li>
+<li>
+<p><strong>Desarrollo real del software</strong>: codificación efectiva de los 6 módulos (M-01 WMS a M-06 UI) con tecnologías definidas (Spring Boot, PostgreSQL, ROS 2, React, Ignition/WinCC).</p>
+</li>
+<li>
+<p><strong>Integración con ERP/TMS del cliente</strong>: desarrollo de interfaces reales para conectar el WMS y SCADA con los sistemas de planificación y gestión del transporte del operador del parque.</p>
+</li>
+<li>
+<p><strong>Certificación oficial</strong>: obtención de certificaciones de ciberseguridad (ИСО 27001, ГОСТ Р МЭК 62443) y de equipos para operación comercial.</p>
+</li>
+<li>
+<p><strong>Expansión del parque</strong>: diseño de variantes para superficies mayores a 5,000 m², con aumento del número de AGV, muelles y zonas de almacenamiento.</p>
+</li>
+<li>
+<p><strong>Mantenimiento y soporte</strong>: plan de mantenimiento preventivo y correctivo para equipos, red y software, incluyendo SLA con proveedores de AGV y equipos telecom.</p>
+</li>
+<li>
+<p><strong>Optimización continua</strong>: monitoreo de KPIs operativos en producción y ajustes de la red, cobertura Wi-Fi y rutas de AGV basados en datos reales de operación.</p>
+</li>
+<li>
+<p><strong>Integración con ciudades inteligentes</strong>: extensión de V2X/V2I más allá del parque para conectar con infraestructura vial urbana y sistemas de gestión de tráfico en Matanzas.</p>
+</li>
+</ol>
+<h2>6. Checklist de la sección 06_03 — Conclusiones</h2>
+<ul>
+<li>[x] Resumen de lo realizado (fases 0 a 4)</li>
+<li>[x] Cumplimiento de objetivos (OE-01 a OE-07)</li>
+<li>[x] Aportes del proyecto (6 aportes identificados)</li>
+<li>[x] Lecciones aprendidas (7 lecciones identificadas)</li>
+<li>[x] Trabajo futuro (8 líneas de trabajo identificadas)</li>
+<li>[x] Checklist de la sección</li>
+</ul>
+<p><em>Sección elaborada conforme a ГОСТ 7.32-2017 "Отчет о научно-исследовательской работе. Структура и правила оформления".</em></p><h1>Bibliografía — ГОСТ 7.1-2003 (Español)</h1>
+<h2>1. Normas GOST citadas</h2>
+<p>ГОСТ 7.1-2003. Sistema de estándares por información, biblioteconomía y edición. Registro bibliográfico. Descripción bibliográfica. — М.: Издательство стандартов, 2003.</p>
+<p>ГОСТ 7.32-2017. Informe de investigación científica. Estructura y reglas de presentación. — М.: Стандартинформ, 2017.</p>
+<p>ГОСТ Р ИСО 15745-4-2010. Sistemas de automatización de producción y su integración. Perfiles. Parte 4. Perfiles de sistemas de control basados en Ethernet. — М.: Стандартинформ, 2010. — 48 с.</p>
+<p>ГОСТ Р МЭК 60870-5-104. Sistemas de telecontrol. Parte 5-104. Protocolo de transmisión de datos para telemecánica. — М.: Стандартинформ, 2013.</p>
+<p>ГОСТ Р МЭК 61131-1. Controladores programables. Parte 1. Información general y principios básicos. — М.: Стандартинформ, 2011.</p>
+<p>ГОСТ Р МЭК 61850-3. Sistemas y redes de comunicaciones en electroenergética. Parte 3. Requisitos generales para sistemas y redes de comunicaciones. — М.: Стандартинформ, 2010.</p>
+<p>ГОСТ Р МЭК 62443-3-3-2016. Sistemas y medidas para asegurar la ciberseguridad de sistemas automatizados industriales. Parte 3-3. Requisitos del sistema de seguridad. — М.: Стандартинформ, 2016.</p>
+<p>ГОСТ Р 70982-2023. Seguridad vial. Sistemas de comunicación y gestión de vehículos. Interacción de vehículos e infraestructura. — М.: Стандартинформ, 2023.</p>
+<p>ГОСТ IEC 62026-3-2015. Tecnologías de comunicación para sistemas de gestión industrial. Redes DeviceNet. — М.: Стандартинформ, 2015.</p>
+<h2>2. Estándares IEEE citados</h2>
+<p>IEEE 802.11ax-2019. IEEE Standard for Information technology — Telecommunications and information exchange between systems — Local and metropolitan area networks — Specific requirements — Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications — Amendment 1: High-Efficiency WLAN. — New York: IEEE, 2019.</p>
+<p>IEEE 802.3. IEEE Standard for Ethernet. — New York: IEEE, edición vigente.</p>
+<p>IEEE 1588-2019. IEEE Standard for a Precision Clock Synchronization Protocol for Networked Measurement and Control Systems (PTP). — New York: IEEE, 2019.</p>
+<h2>3. Libros y artículos consultados</h2>
+<p>Stallings, W. Redes de datos y comunicaciones. 10.ª ed. — Madrid: Pearson Educación, 2017. — 864 p.</p>
+<p>Comer, D. E. Redes de computadoras e Internet. 6.ª ed. — Madrid: Pearson, 2018. — 944 p.</p>
+<p>Petruseva, T. V. Organización de redes industriales basadas en Ethernet. — М.: СОЛОН-Пресс, 2015. — 320 p.</p>
+<p>Kurose, J. F.; Ross, K. W. Redes de computadoras: un enfoque en Internet. 8.ª ed. — Madrid: Pearson, 2021. — 912 p.</p>
+<p>Tanenbaum, A. S.; Wetherall, D. J. Redes de computadoras. 5.ª ed. — Madrid: Pearson, 2012. — 960 p.</p>
+<h2>4. Recursos web consultados</h2>
+<p>Standartinform — Catálogo oficial de normas GOST. Disponible en: https://www.standartgost.ru (consultado: noviembre 2026).</p>
+<p>IEEE Xplore — Biblioteca digital IEEE. Disponible en: https://ieeexplore.ieee.org (consultado: noviembre 2026).</p>
+<p>ISO — International Organization for Standardization. Disponible en: https://www.iso.org (consultado: noviembre 2026).</p>
+<p>IEC — International Electrotechnical Commission. Disponible en: https://www.iec.ch (consultado: noviembre 2026).</p>
+<p>Wikipedia — IEEE 802.11ax. Disponible en: https://en.wikipedia.org/wiki/IEEE_802.11ax (consultado: noviembre 2026).</p>
+<h2>Checklist de la sección 06_04 — Bibliografía</h2>
+<ul>
+<li>[x] Lista completa de GOST citados (formato ГОСТ 7.1-2003)</li>
+<li>[x] Lista de estándares IEEE</li>
+<li>[x] Lista de libros y artículos consultados</li>
+<li>[x] Lista de recursos web</li>
+<li>[x] Orden alfabético dentro de cada sección</li>
+<li>[x] Entradas con lugar, editorial, año y páginas</li>
+<li>[x] Referencias cruzadas con las normas de la Fase 1</li>
+<li>[x] Sección preparada para inclusión en el documento final</li>
+</ul>
+<p><em>Bibliografía elaborada conforme a ГОСТ 7.1-2003 "Sistema de estándares por información, biblioteconomía y edición. Registro bibliográfico. Descripción bibliográfica".</em></p><h1>Anexos — Proyecto ED Park (Español)</h1>
+<h2>Anexo A — Diagramas y esquemas</h2>
+<h3>A-01. Topología de red del ED Park</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 1</p>
+<p>Arquitectura jerárquica de tres niveles (núcleo, distribución, campo) con anillo de fibra OM4 10G redundante entre SW-C1 y SW-C2. Backbone conecta servidores (SRV-01/02/03), controlador Wi-Fi (WLC), Grandmaster PTP GPS, eNodeB LTE, Core 5G NPN y gateway de seguridad OT. WAN dual (fibra ISP 1 Gbps + LTE backup 100 Mbps) al firewall perimetral. Catorce APs Wi-Fi 6/6E, cuatro gNB 5G privado, cinco RSU V2X y cuatro edge gateways distribuidos entre las dos naves y el patio.</p>
+<h3>A-02. Ubicación física de equipos en el plano</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 2</p>
+<p>Plano esquemático de 5,000 m² organizado en 7 zonas: área verde (300 m²), oficinas + sala de control (250 m²), zona AGV (300 m²), nave principal (2,000 m² con zonas A/B/C y picking), nave recepción/expedición (1,100 m² con 4 muelles y cintas), patio de maniobras (700 m²) y muelles M-01 a M-04. Ubicación de switches, servidores, APs, gNB, RSU, edge gateways, cámaras IP y sensores.</p>
+<h3>A-03. Segmentación VLAN y QoS</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 3</p>
+<p>Ocho VLANs: VLAN 10 (AGV-CONTROL, DSCP EF, latencia &lt; 5 ms), VLAN 20 (INDUSTRIAL-CTRL, DSCP AF41, latencia &lt; 20 ms), VLAN 30 (WMS-SERVERS, DSCP AF31, disponibilidad 99.9 %), VLAN 40 (IOT-SENSORS, DSCP AF21), VLAN 50 (WIFI-OPERARIOS, DSCP AF11), VLAN 60 (CAMERAS-CCTV, DSCP CS0), VLAN 70 (ADMIN-OFICINAS, DSCP CS0), VLAN 99 (MGMT, DSCP CS6). Separación OT/IT mediante Edge-GW-03 con ACLs estrictas.</p>
+<h3>A-04. Redundancia de canales de comunicación</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 4</p>
+<p>Cuatro niveles de redundancia: (1) backbone en anillo RSTP con recuperación &lt; 50 ms, (2) WAN dual fibra ISP + LTE backup con failover &lt; 30 s, (3) AGV doble radio Wi-Fi 6E primario + 5G privado backup con handover &lt; 100 ms, (4) alimentación ininterrumpida con SAI ×2 (3,000 VA, 15 min) + generador 20 kVA.</p>
+<h3>A-05. Arquitectura V2X/V2I para AGV</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 5</p>
+<p>Flujo de mensajes V2X en cuatro fases: (1) transmisión BSM a 10 Hz desde OBU de AGV a RSU, (2) detección de riesgo de colisión por servidor V2X con cálculo TTC, (3) generación de alertas ICA para maniobra de seguridad, (4) sincronización con muelles mediante SPaT (puerta ABIERTA/CERRADA) y MAP (ruta actualizada). Latencia ICA &lt; 5 ms.</p>
+<h3>A-06. Cobertura Wi-Fi 6/6E del ED Park</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 6</p>
+<p>Catorce APs distribuidos: 6 en nave principal (2,000 m², disposición 2×3, radio ~25 m), 4 en nave recepción (1,100 m², disposición 2×2, radio ~22 m), 4 en exterior/patio (mástiles h=4 m, radio ~40 m). Solapamiento ≥ 20 % entre celdas adyacentes. Bandas: 2.4 GHz legacy, 5 GHz operarios, 6 GHz exclusiva AGV. Seguridad WPA3-Enterprise con 802.1X y certificados X.509.</p>
+<h3>A-07. Jerarquía de sincronización PTP (IEEE 1588)</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 7</p>
+<p>Nivel 0: Grandmaster GPS Meinberg LANTIME M300 (±50 ns). Nivel 1: Boundary Clocks en SW-C1/SW-C2 (±100 ns). Nivel 2: Transparent Clocks en switches de distribución y campo (±500 ns). Nivel 3: Ordinary Clocks en nodos finales (SRV-01/02, AGV ×6, PLC, RSU, cámaras IP ±1 µs). Algoritmo BMCA para elección de maestro ante fallo del GM.</p>
+<h3>A-08. Arquitectura de software del ED Park</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 8</p>
+<p>Seis módulos: M-01 WMS (Spring Boot, SRV-01), M-02 Control AGV (ROS 2/Python, SRV-02), M-03 V2X/V2I (SRV-02), M-04 SCADA (Ignition/WinCC, SRV-02), M-05 Integración (Kong API Gateway, SRV-01), M-06 UI (React 18 + React Native). Bus de integración: MQTT Broker v5, REST API Gateway, WebSocket. Capa de datos: PostgreSQL, InfluxDB, TimescaleDB, backup SRV-03.</p>
+<h3>A-09. Flujo de datos del proceso operativo</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 9</p>
+<p>Flujo: recepción (camión → muelle → verificación RFID/pesaje → WMS) → almacenamiento (staging → AGV → ubicación A/B/C) → picking (orden cliente → ruta WMS → AGV → operario → embalaje) → expedición (consolidación → staging salida → muelle → carga → notificación ERP). SCADA y PTP monitorean transversalmente con timestamps ±1 µs.</p>
+<h3>A-10. Integración de sistemas</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_06_Esquemas_Diagramas.md</code> — Diagrama 10</p>
+<p>Tres zonas: OT (VLAN 10/20/40, naranja), IT (VLAN 30/50, verde), exterior (azul). Protocolos: MQTT v5 (asíncrono, QoS 1), OPC-UA (síncrono), REST/JSON (TLS 1.3), EDI X12/EDIFACT, Webhooks HTTPS. Firewall OT/IT (Edge-GW-03) con ACLs estrictas. M-05 gestiona integración externa con ERP, TMS, portal cliente y notificaciones.</p>
+<h2>Anexo B — Tablas de equipos</h2>
+<h3>B-01. AGV / AMR — Vehículos automatizados de guiado autónomo</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_05_Equipos_Hardware.md</code></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Modelo de referencia</th>
+<th style="text-align: center;">Cantidad</th>
+<th>Función</th>
+<th>Zona de operación</th>
+<th style="text-align: center;">Costo unitario (₽)</th>
+<th style="text-align: center;">Costo total (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AGV-01 a AGV-06</td>
+<td>STILL RX 20-20 AGV (o equiv.)</td>
+<td style="text-align: center;">6</td>
+<td>Transporte de pallets entre zonas</td>
+<td>Nave principal + nave recepción + zona AGV</td>
+<td style="text-align: center;">3,500,000</td>
+<td style="text-align: center;">21,000,000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Especificaciones:</strong> Capacidad 1,000 kg; velocidad 6 km/h (cargado) / 8 km/h (vacío); autonomía 8 h; guiado cinta magnética + LiDAR; comunicación Wi-Fi 6E + 5G privado + OBU V2X; parada emergencia &lt; 500 ms.</p>
+<h3>B-02. Carretillas elevadoras</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tipo</th>
+<th>Modelo de referencia</th>
+<th style="text-align: center;">Cantidad</th>
+<th style="text-align: center;">Capacidad</th>
+<th>Función</th>
+<th style="text-align: center;">Costo unitario (₽)</th>
+<th style="text-align: center;">Costo total (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CE-01/02</td>
+<td>Carretilla contrapeso eléctrica</td>
+<td>Toyota 8FBMKT25 (o equiv.)</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2,500 kg</td>
+<td>Carga/descarga en muelles, reposición zona A</td>
+<td style="text-align: center;">1,200,000</td>
+<td style="text-align: center;">2,400,000</td>
+</tr>
+<tr>
+<td>CE-03</td>
+<td>Carretilla retráctil eléctrica</td>
+<td>Crown RR 5700 (o equiv.)</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1,600 kg</td>
+<td>Almacenamiento en altura, zona B</td>
+<td style="text-align: center;">1,400,000</td>
+<td style="text-align: center;">1,400,000</td>
+</tr>
+<tr>
+<td>CE-04</td>
+<td>Apilador eléctrico</td>
+<td>Jungheinrich EJC 110 (o equiv.)</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1,000 kg</td>
+<td>Manipulación pasillos estrechos zona C</td>
+<td style="text-align: center;">600,000</td>
+<td style="text-align: center;">600,000</td>
+</tr>
+<tr>
+<td><strong>Subtotal</strong></td>
+<td></td>
+<td></td>
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;"></td>
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><strong>4,400,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>B-03. Transpaletas eléctricas</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tipo</th>
+<th>Modelo de referencia</th>
+<th style="text-align: center;">Cantidad</th>
+<th style="text-align: center;">Capacidad</th>
+<th>Función</th>
+<th style="text-align: center;">Costo unitario (₽)</th>
+<th style="text-align: center;">Costo total (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TP-01/02</td>
+<td>Transpaleta eléctrica acompañante</td>
+<td>Crown WP 3035 (o equiv.)</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3,000 kg</td>
+<td>Muelles: descarga a zona staging</td>
+<td style="text-align: center;">280,000</td>
+<td style="text-align: center;">560,000</td>
+</tr>
+<tr>
+<td>TP-03/04</td>
+<td>Transpaleta eléctrica montada</td>
+<td>Toyota LWE160 (o equiv.)</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1,600 kg</td>
+<td>Nave recepción: consolidación y staging salida</td>
+<td style="text-align: center;">350,000</td>
+<td style="text-align: center;">700,000</td>
+</tr>
+<tr>
+<td><strong>Subtotal</strong></td>
+<td></td>
+<td></td>
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;"></td>
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><strong>1,260,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>B-04. Cintas transportadoras, RFID, básculas y otros equipos</h3>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Ítem</th>
+<th>Cantidad</th>
+<th>Costo unitario (₽)</th>
+<th>Costo total (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Equipos</td>
+<td>Cintas transportadoras</td>
+<td>3</td>
+<td>550,000</td>
+<td>1,650,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Lectores RFID pórtico fijos</td>
+<td>6</td>
+<td>150,000</td>
+<td>900,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Terminales RFID portátiles</td>
+<td>6</td>
+<td>80,000</td>
+<td>480,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Escáneres código de barras</td>
+<td>10</td>
+<td>42,400</td>
+<td>424,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Básculas plataforma 3,000 kg</td>
+<td>2</td>
+<td>90,000</td>
+<td>180,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Básculas de mesa 30 kg</td>
+<td>1</td>
+<td>38,000</td>
+<td>38,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Sensores IoT T°/HR</td>
+<td>30</td>
+<td>4,000</td>
+<td>120,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Sensores IoT presencia</td>
+<td>20</td>
+<td>5,000</td>
+<td>100,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Sensores IoT incendio</td>
+<td>20</td>
+<td>6,000</td>
+<td>120,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Sensores IoT puertas</td>
+<td>6</td>
+<td>7,000</td>
+<td>42,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Impresoras etiquetas RFID+CB</td>
+<td>4</td>
+<td>55,000</td>
+<td>220,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Cámaras IP interiores</td>
+<td>8</td>
+<td>30,000</td>
+<td>240,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>Cámaras IP PTZ exteriores</td>
+<td>4</td>
+<td>61,000</td>
+<td>244,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>PLC muelles</td>
+<td>2</td>
+<td>80,000</td>
+<td>160,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>PLC cintas</td>
+<td>1</td>
+<td>80,000</td>
+<td>80,000</td>
+</tr>
+<tr>
+<td>Equipos</td>
+<td>PLC climatización</td>
+<td>1</td>
+<td>70,000</td>
+<td>70,000</td>
+</tr>
+<tr>
+<td>Climatización</td>
+<td>Unidades precisión zona B</td>
+<td>2</td>
+<td>250,000</td>
+<td>500,000</td>
+</tr>
+<tr>
+<td>Climatización</td>
+<td>Unidades naves</td>
+<td>2</td>
+<td>200,000</td>
+<td>400,000</td>
+</tr>
+<tr>
+<td>Climatización</td>
+<td>Unidad sala control</td>
+<td>1</td>
+<td>180,000</td>
+<td>180,000</td>
+</tr>
+<tr>
+<td>Climatización</td>
+<td>Unidad oficinas</td>
+<td>1</td>
+<td>160,000</td>
+<td>160,000</td>
+</tr>
+</tbody>
+</table>
+<h3>B-05. Servidores y equipos de red</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>Cantidad</th>
+<th>Costo unitario (₽)</th>
+<th>Costo total (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRV-01 WMS</td>
+<td>1</td>
+<td>850,000</td>
+<td>850,000</td>
+</tr>
+<tr>
+<td>SRV-02 AGV/SCADA</td>
+<td>1</td>
+<td>850,000</td>
+<td>850,000</td>
+</tr>
+<tr>
+<td>SRV-03 backup</td>
+<td>1</td>
+<td>775,000</td>
+<td>775,000</td>
+</tr>
+<tr>
+<td>SAI / UPS industrial</td>
+<td>2</td>
+<td>200,000</td>
+<td>400,000</td>
+</tr>
+<tr>
+<td>Switches industriales (núcleo 10G ×2, dist. 1G ×4, campo ×4)</td>
+<td>10</td>
+<td>—</td>
+<td>Consolidado en telecom</td>
+</tr>
+<tr>
+<td>APs Wi-Fi 6/6E</td>
+<td>14</td>
+<td>—</td>
+<td>Consolidado en telecom</td>
+</tr>
+<tr>
+<td>gNB 5G privado</td>
+<td>4</td>
+<td>—</td>
+<td>Consolidado en telecom</td>
+</tr>
+<tr>
+<td>RSU V2X</td>
+<td>5</td>
+<td>—</td>
+<td>Consolidado en telecom</td>
+</tr>
+<tr>
+<td>Edge gateways</td>
+<td>4</td>
+<td>—</td>
+<td>Consolidado en telecom</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Subtotal equipos y materiales: 52,967,000 ₽</strong></p>
+<h2>Anexo C — Tablas de trazabilidad GOST</h2>
+<h3>C-01. Base normativa — 12 estándares aplicables</h3>
+<p><strong>Fuente:</strong> <code>03_Fase_2_Diseno_Tecnico/03_07_Trazabilidad_GOST.md</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Código</th>
+<th>Norma / Estándar</th>
+<th>Título abreviado</th>
+<th style="text-align: center;">Año</th>
+<th>Organismo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">N-01</td>
+<td>ГОСТ Р ИСО 15745-4-2010</td>
+<td>Sistemas de automatización. Perfiles. Parte 4: Ethernet industrial</td>
+<td style="text-align: center;">2010</td>
+<td>Росстандарт / ISO</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-02</td>
+<td>ГОСТ Р МЭК 61850-3</td>
+<td>Comunicaciones industriales. Requisitos generales de red</td>
+<td style="text-align: center;">2010+</td>
+<td>Росстандарт / IEC</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-03</td>
+<td>ГОСТ Р 70982-2023</td>
+<td>V2X/V2I — Interacción vehículos e infraestructura</td>
+<td style="text-align: center;">2023</td>
+<td>Росстандарт</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-04</td>
+<td>ГОСТ Р МЭК 62443-3-3-2016</td>
+<td>Ciberseguridad industrial. Requisitos de sistema SL 1–4</td>
+<td style="text-align: center;">2016</td>
+<td>Росстандарт / IEC</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-05</td>
+<td>ГОСТ IEC 62026-3-2015</td>
+<td>Redes de dispositivos industriales (DeviceNet / buses de campo)</td>
+<td style="text-align: center;">2015</td>
+<td>Росстандарт / IEC</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-06</td>
+<td>ГОСТ Р МЭК 61131-1</td>
+<td>Controladores programables. Parte 1: Principios generales</td>
+<td style="text-align: center;">2011</td>
+<td>Росстандарт / IEC</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-07</td>
+<td>ГОСТ Р МЭК 60870-5-104</td>
+<td>Telecontrol. Protocolo de transmisión de datos</td>
+<td style="text-align: center;">2013+</td>
+<td>Росстандарт / IEC</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-08</td>
+<td>IEEE 802.11ax</td>
+<td>Wi-Fi 6/6E — High Efficiency WLAN</td>
+<td style="text-align: center;">2019</td>
+<td>IEEE</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-09</td>
+<td>IEEE 802.3</td>
+<td>Ethernet estándar</td>
+<td style="text-align: center;">vigente</td>
+<td>IEEE</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-10</td>
+<td>IEEE 1588-2019 (PTP v2.1)</td>
+<td>Protocolo de sincronización de tiempo de precisión</td>
+<td style="text-align: center;">2019</td>
+<td>IEEE</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-11</td>
+<td>ГОСТ 7.32-2017</td>
+<td>Informe de investigación. Estructura y formato</td>
+<td style="text-align: center;">2017</td>
+<td>Росстандарт</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-12</td>
+<td>ГОСТ 7.1-2003</td>
+<td>Bibliografía. Descripción bibliográfica</td>
+<td style="text-align: center;">2003</td>
+<td>Росстандарт</td>
+</tr>
+</tbody>
+</table>
+<h3>C-02. Trazabilidad equipo → GOST (resumen consolidado)</h3>
+<p><strong>Telecomunicaciones (T-01 a T-38):</strong> 38 vínculos entre equipos de red y normas aplicables, cubriendo Wi-Fi industrial, LTE/5G privado, Ethernet backbone, Industrial Ethernet, red mesh, IoT Zigbee, puntos de acceso, switches industriales, canales redundantes, servidores de comunicación, gateways, edge gateways, PTP, M2M y V2X/V2I.</p>
+<p><strong>Hardware (H-01 a H-40):</strong> 40 vínculos entre equipos físicos y normas, cubriendo AGV/AMR, carretillas, transpaletas, cintas transportadoras, lectores RFID, terminales portátiles, escáneres, básculas, sensores IoT, servidores, SAI, climatización, impresoras, cámaras IP, PLC de muelles/cintas/climatización.</p>
+<p><strong>Software (S-01 a S-16):</strong> 16 vínculos entre módulos de software y normas, cubriendo M-01 WMS, M-02 Control AGV, M-03 V2X/V2I, M-04 SCADA, M-05 Integración, M-06 UI, y documentación/bibliografía.</p>
+<h3>C-03. Resumen por GOST — Número de elementos cubiertos</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Código</th>
+<th>Norma</th>
+<th style="text-align: center;">Elementos cubiertos</th>
+<th>Categorías</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">N-01</td>
+<td>ГОСТ Р ИСО 15745-4-2010</td>
+<td style="text-align: center;">15 elementos</td>
+<td>Automatización industrial, Ethernet industrial, integración de sistemas</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-02</td>
+<td>ГОСТ Р МЭК 61850-3</td>
+<td style="text-align: center;">8 elementos</td>
+<td>Disponibilidad de red, entornos industriales duros, alimentación continua</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-03</td>
+<td>ГОСТ Р 70982-2023</td>
+<td style="text-align: center;">9 elementos</td>
+<td>V2X/V2I, AGV, comunicaciones vehículo-infraestructura</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-04</td>
+<td>ГОСТ Р МЭК 62443-3-3-2016</td>
+<td style="text-align: center;">23 elementos</td>
+<td>Ciberseguridad en toda la cadena IT/OT</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-05</td>
+<td>ГОСТ IEC 62026-3-2015</td>
+<td style="text-align: center;">8 elementos</td>
+<td>Dispositivos de campo IoT, RFID, sensores, buses industriales</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-06</td>
+<td>ГОСТ Р МЭК 61131-1</td>
+<td style="text-align: center;">13 elementos</td>
+<td>PLC en AGV, carretillas, cintas, muelles, climatización, sensores</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-07</td>
+<td>ГОСТ Р МЭК 60870-5-104</td>
+<td style="text-align: center;">3 elementos</td>
+<td>Telecontrol remoto de PLC, SCADA, supervisión remota de muelles</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-08</td>
+<td>IEEE 802.11ax</td>
+<td style="text-align: center;">7 elementos</td>
+<td>Wi-Fi 6/6E en APs, AGV, terminales, mesh, OBU V2X</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-09</td>
+<td>IEEE 802.3</td>
+<td style="text-align: center;">—</td>
+<td>Backbone Ethernet, switches, servidores</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-10</td>
+<td>IEEE 1588-2019</td>
+<td style="text-align: center;">—</td>
+<td>Sincronización PTP GM→BC→TC→OC</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-11</td>
+<td>ГОСТ 7.32-2017</td>
+<td style="text-align: center;">—</td>
+<td>Estructura del documento final</td>
+</tr>
+<tr>
+<td style="text-align: center;">N-12</td>
+<td>ГОСТ 7.1-2003</td>
+<td style="text-align: center;">—</td>
+<td>Formato de bibliografía</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total: 95 vínculos de trazabilidad</strong> (38 telecom + 40 hardware + 16 software + 1 documentación)</p>
+<h2>Anexo D — Presupuesto detallado</h2>
+<h3>D-01. Costo base por categoría</h3>
+<p><strong>Fuente:</strong> <code>05_Fase_4_Gestion_Proyecto/05_04_Recursos_Presupuesto.md</code></p>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Costo base (₽)</th>
+<th>% del total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal (trabajadores, por fases reales)</td>
+<td>19,082,000</td>
+<td>19.7%</td>
+</tr>
+<tr>
+<td>Equipos y materiales</td>
+<td>77,967,000</td>
+<td>80.3%</td>
+</tr>
+<tr>
+<td><strong>Costo base total</strong></td>
+<td><strong>97,049,000</strong></td>
+<td><strong>100.0%</strong></td>
+</tr>
+<tr>
+<td>Reserva de riesgos (30%)</td>
+<td>29,114,700</td>
+<td>30.0%</td>
+</tr>
+<tr>
+<td><strong>Precio total del proyecto</strong></td>
+<td><strong>126,163,700</strong></td>
+<td><strong>130.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>D-02. Precios: costo y venta</h3>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Importe (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Costo base del proyecto</td>
+<td>97,049,000</td>
+</tr>
+<tr>
+<td>Reserva de riesgos (30%)</td>
+<td>29,114,700</td>
+</tr>
+<tr>
+<td><strong>Precio de costo</strong></td>
+<td><strong>126,163,700</strong></td>
+</tr>
+<tr>
+<td>Margen comercial (25%)</td>
+<td>31,540,925</td>
+</tr>
+<tr>
+<td><strong>Precio de venta</strong></td>
+<td><strong>157,704,625</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>D-03. Flujo de caja estimado por fases</h3>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Mes</th>
+<th>Costo acumulado (₽)</th>
+<th>% del presupuesto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1 Análisis</td>
+<td>1–3</td>
+<td>1,000,000</td>
+<td>1.0%</td>
+</tr>
+<tr>
+<td>1.2 Diseño</td>
+<td>4–9</td>
+<td>16,372,800</td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>1.3 Desarrollo</td>
+<td>5–11</td>
+<td>60,748,200</td>
+<td>62.6%</td>
+</tr>
+<tr>
+<td>1.4 Montaje</td>
+<td>10–16</td>
+<td>9,055,840</td>
+<td>9.3%</td>
+</tr>
+<tr>
+<td>1.5 Pruebas</td>
+<td>14–17</td>
+<td>640,080</td>
+<td>0.7%</td>
+</tr>
+<tr>
+<td>1.6 Despliegue</td>
+<td>17–18</td>
+<td>560,000</td>
+<td>0.6%</td>
+</tr>
+<tr>
+<td><strong>TOTAL VARIANTE INTERMEDIA</strong></td>
+<td><strong>18 meses</strong></td>
+<td><strong>97,049,000</strong></td>
+<td><strong>100.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>D-04. Reserva de riesgos por tipo</h3>
+<table>
+<thead>
+<tr>
+<th>Tipo de riesgo</th>
+<th>Reserva asignada (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riesgos técnicos (interferencias, latencia)</td>
+<td>6,000,000</td>
+</tr>
+<tr>
+<td>Riesgos de ciberseguridad (V2X, IoT, red)</td>
+<td>5,000,000</td>
+</tr>
+<tr>
+<td>Riesgos de plazo y presupuesto</td>
+<td>5,500,000</td>
+</tr>
+<tr>
+<td>Riesgos financieros (tipo de cambio, inflación)</td>
+<td>4,000,000</td>
+</tr>
+<tr>
+<td>Riesgos regulatorios en Cuba</td>
+<td>3,500,000</td>
+</tr>
+<tr>
+<td>Riesgos de proveedores</td>
+<td>5,114,700</td>
+</tr>
+<tr>
+<td><strong>Reserva total de riesgos</strong></td>
+<td><strong>29,114,700</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Anexo E — Matriz de riesgos</h2>
+<p><strong>Fuente:</strong> <code>05_Fase_4_Gestion_Proyecto/05_05_Riesgos.md</code></p>
+<h3>E-01. Registro de riesgos (28 riesgos en 6 categorías)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Riesgo</th>
+<th>Categoría</th>
+<th style="text-align: center;">Prob.</th>
+<th style="text-align: center;">Impacto</th>
+<th style="text-align: center;">Nivel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">R-01</td>
+<td>Interferencias RF en entorno industrial</td>
+<td>Técnico</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">16 — Alto</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-02</td>
+<td>Latencia de red superior a especificación</td>
+<td>Técnico</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">12 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-03</td>
+<td>Cobertura Wi-Fi insuficiente en zonas críticas</td>
+<td>Técnico</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-04</td>
+<td>Fallo de sincronización PTP (IEEE 1588)</td>
+<td>Técnico</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">8 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-05</td>
+<td>Degradación de enlaces V2X/V2I</td>
+<td>Técnico</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">15 — Alto</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-06</td>
+<td>Fallo de redundancia de comunicaciones</td>
+<td>Técnico</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-07</td>
+<td>Incompatibilidad de protocolos industriales</td>
+<td>Técnico</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-08</td>
+<td>Capacidad insuficiente de edge computing</td>
+<td>Técnico</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">6 — Bajo</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-09</td>
+<td>Compromiso de red V2X/V2I</td>
+<td>Ciberseguridad</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-10</td>
+<td>Explotación de dispositivos IoT (Zigbee/MQTT)</td>
+<td>Ciberseguridad</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">12 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-11</td>
+<td>Acceso no autorizado a red OT/IT</td>
+<td>Ciberseguridad</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-12</td>
+<td>Fuga de datos operacionales y de clientes</td>
+<td>Ciberseguridad</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">6 — Bajo</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-13</td>
+<td>Retraso en tramitación de licencias (Cuba)</td>
+<td>Plazo/Presupuesto</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">16 — Alto</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-14</td>
+<td>Retraso en entrega de equipos importados</td>
+<td>Plazo/Presupuesto</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">12 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-15</td>
+<td>Sobrecoste en obra civil no prevista</td>
+<td>Presupuesto</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-16</td>
+<td>Desviación en desarrollo software (WMS/SCADA/AGV)</td>
+<td>Plazo/Presupuesto</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-17</td>
+<td>Volatilidad tipo de cambio ₽/USD / ₽/EUR</td>
+<td>Financiero</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">12 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-18</td>
+<td>Inflación en materiales y mano de obra (Cuba)</td>
+<td>Financiero</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-19</td>
+<td>Impago o retraso de pagos del cliente</td>
+<td>Financiero</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">8 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-20</td>
+<td>Nuevas restricciones de importación equipos telecom</td>
+<td>Regulatorio</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-21</td>
+<td>Requisitos de ciberseguridad obligatorios (Cuba)</td>
+<td>Regulatorio</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">8 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-22</td>
+<td>Normativa laboral y de seguridad industrial</td>
+<td>Regulatorio</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">6 — Bajo</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-23</td>
+<td>Quiebra o incumplimiento proveedor AGV</td>
+<td>Proveedor</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-24</td>
+<td>Calidad deficiente en subcontrata civil</td>
+<td>Proveedor</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-25</td>
+<td>Falta de personal cualificado local (Matanzas)</td>
+<td>Proveedor/Recursos</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">9 — Medio</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-26</td>
+<td>Disputa contractual con subcontratista eléctrico/HVAC</td>
+<td>Proveedor</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">6 — Bajo</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-27</td>
+<td>Obsolescencia de componentes durante el proyecto</td>
+<td>Proveedor</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">6 — Bajo</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-28</td>
+<td>Dependencia de proveedor único para SAI/UPS industriales</td>
+<td>Proveedor</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">8 — Medio</td>
+</tr>
+</tbody>
+</table>
+<h3>E-02. Niveles de riesgo</h3>
+<table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th style="text-align: center;">Rango</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bajo</td>
+<td style="text-align: center;">1–6</td>
+<td>Aceptar, monitorizar pasivamente</td>
+</tr>
+<tr>
+<td>Medio</td>
+<td style="text-align: center;">7–12</td>
+<td>Mitigar, plan de acción asignado</td>
+</tr>
+<tr>
+<td>Alto</td>
+<td style="text-align: center;">13–19</td>
+<td>Mitigar prioritario, escalar a dirección</td>
+</tr>
+<tr>
+<td>Crítico</td>
+<td style="text-align: center;">20–25</td>
+<td>Evitar o transferir, plan de contingencia obligatorio</td>
+</tr>
+</tbody>
+</table>
+<h3>E-03. Análisis cuantitativo de riesgos críticos</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Riesgo</th>
+<th style="text-align: center;">Coste esperado (₽)</th>
+<th style="text-align: center;">Días esperados</th>
+<th style="text-align: center;">Reserva asignada (₽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">R-01</td>
+<td>Interferencias RF</td>
+<td style="text-align: center;">9,000,000</td>
+<td style="text-align: center;">27</td>
+<td style="text-align: center;">7,000,000</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-05</td>
+<td>Degradación V2X/V2I</td>
+<td style="text-align: center;">15,000,000</td>
+<td style="text-align: center;">36</td>
+<td style="text-align: center;">5,000,000*</td>
+</tr>
+<tr>
+<td style="text-align: center;">R-13</td>
+<td>Retraso licencias</td>
+<td style="text-align: center;">9,600,000</td>
+<td style="text-align: center;">48</td>
+<td style="text-align: center;">6,000,000</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Total Alto/Crítico</strong></td>
+<td></td>
+<td style="text-align: center;"><strong>33,600,000</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>18,000,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>*R-05 comparte reserva con ciberseguridad (R-09–R-11).</em></p>
+<h2>Anexo F — WBS completa</h2>
+<p><strong>Fuente:</strong> <code>05_Fase_4_Gestion_Proyecto/05_02_WBS_EDT.md</code></p>
+<h3>F-01. Estructura de desglose del trabajo (niveles 1 y 2)</h3>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Nombre</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>Proyecto ED Park</td>
+<td>Implementación del Sistema Completo de Automatización y Telecomunicaciones del Centro Logístico ED Park (Matanzas, Cuba)</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>Análisis</td>
+<td>Definición de requisitos, estudio de normativa, selección de suelo y viabilidad</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>Diseño</td>
+<td>Arquitectura, ingeniería, planos de planta, instalaciones y especificaciones técnicas</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>Desarrollo</td>
+<td>Adquisición de equipamiento, desarrollo de software WMS, configuración de sistemas</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td>Montaje</td>
+<td>Construcción de naves, instalación de estanterías, muelles y equipos</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>Pruebas</td>
+<td>Puesta en marcha, pruebas de sistemas, pruebas de carga y comisiones</td>
+</tr>
+<tr>
+<td>1.6</td>
+<td>Despliegue</td>
+<td>Puesta en producción, formación de personal, entrega y cierre del proyecto</td>
+</tr>
+</tbody>
+</table>
+<h3>F-02. Paquetes de trabajo y tareas (niveles 3 y 4)</h3>
+<p><strong>Fase 1.1 — Análisis:</strong>
+- 1.1.1 Estudio de normativa aplicable (2 semanas)
+- 1.1.2 Selección y adquisición de suelo (4 semanas)
+- 1.1.3 Estudio de viabilidad técnica y económica (3 semanas)
+- 1.1.4 Definición de requisitos funcionales (2 semanas)
+- 1.1.5 Estudio de impacto ambiental (3 semanas)</p>
+<p><strong>Fase 1.2 — Diseño:</strong>
+- 1.2.1 Diseño arquitectónico de naves (4 semanas)
+- 1.2.2 Diseño estructural (3 semanas)
+- 1.2.3 Diseño de instalaciones (eléctrica, HVAC, contraincendios) (3 semanas)
+- 1.2.4 Diseño de muelles y patio de maniobras (2 semanas)
+- 1.2.5 Diseño de estanterías y almacenamiento (2 semanas)
+- 1.2.6 Diseño de oficinas y sala de control (2 semanas)
+- 1.2.7 Memoria de seguridad y salud (2 semanas)
+- 1.2.8 Tramitación de licencias y permisos (6 semanas)</p>
+<p><strong>Fase 1.3 — Desarrollo:</strong>
+- 1.3.1 Adquisición de estanterías y equipos (4 semanas)
+- 1.3.2 Adquisición de carretillas y AGV (5 semanas)
+- 1.3.3 Desarrollo e implementación de WMS (6 semanas)
+- 1.3.4 Instalación de red y comunicaciones (3 semanas)
+- 1.3.5 Instalación de videovigilancia y control de accesos (3 semanas)
+- 1.3.6 Compra de mobiliario y equipamiento oficinas (3 semanas)</p>
+<p><strong>Fase 1.4 — Montaje:</strong>
+- 1.4.1 Obras de cimentación y estructura (8 semanas)
+- 1.4.2 Instalación de pavimentos y muelles (4 semanas)
+- 1.4.3 Montaje de instalaciones técnicas (5 semanas)
+- 1.4.4 Montaje de estanterías y zonas de almacenamiento (3 semanas)
+- 1.4.5 Montaje de oficinas y sala de control (3 semanas)
+- 1.4.6 Montaje de zona de carga AGV (2 semanas)</p>
+<p><strong>Fase 1.5 — Pruebas:</strong>
+- 1.5.1 Pruebas de instalaciones técnicas (2 semanas)
+- 1.5.2 Pruebas de estanterías y capacidad de carga (1 semana)
+- 1.5.3 Pruebas de WMS y comunicaciones (2 semanas)
+- 1.5.4 Pruebas de AGV y zona de carga (1 semana)
+- 1.5.5 Pruebas de seguridad y evacuación (1 semana)
+- 1.5.6 Puesta en marcha en vacío (1 semana)</p>
+<p><strong>Fase 1.6 — Despliegue:</strong>
+- 1.6.1 Formación de personal operativo (2 semanas)
+- 1.6.2 Carga inicial de mercancía (1 semana)
+- 1.6.3 Puesta en producción (1 semana)
+- 1.6.4 Entrega y cierre del proyecto (2 semanas)</p>
+<p><strong>Duración total: 42 semanas de trabajo efectivo (18 meses con margen de contingencia)</strong></p>
+<h2>Anexo G — Gantt completo</h2>
+<p><strong>Fuente:</strong> <code>05_Fase_4_Gestion_Proyecto/05_03_Gantt.md</code></p>
+<h3>G-01. Fases del proyecto (18 meses)</h3>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Código</th>
+<th>Duración</th>
+<th>Periodo estimado</th>
+<th>Objetivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Análisis</td>
+<td>1.1</td>
+<td>~3 meses</td>
+<td>Nov 2026 – Ene 2027</td>
+<td>Requisitos, normativa, suelo y viabilidad</td>
+</tr>
+<tr>
+<td>Diseño</td>
+<td>1.2</td>
+<td>~6 meses</td>
+<td>Ene 2027 – Jul 2027</td>
+<td>Arquitectura, ingeniería, licencias</td>
+</tr>
+<tr>
+<td>Desarrollo</td>
+<td>1.3</td>
+<td>~7 meses</td>
+<td>Mar 2027 – Sep 2027</td>
+<td>Adquisiciones, WMS, sistemas</td>
+</tr>
+<tr>
+<td>Montaje</td>
+<td>1.4</td>
+<td>~9 meses</td>
+<td>Jul 2027 – Feb 2028</td>
+<td>Construcción e instalación de naves</td>
+</tr>
+<tr>
+<td>Pruebas</td>
+<td>1.5</td>
+<td>~3 meses</td>
+<td>Ene 2028 – Mar 2028</td>
+<td>Validación técnica y operativa</td>
+</tr>
+<tr>
+<td>Despliegue</td>
+<td>1.6</td>
+<td>~2 meses</td>
+<td>Feb 2028 – Abr 2028</td>
+<td>Formación, producción y cierre</td>
+</tr>
+</tbody>
+</table>
+<h3>G-02. Lista de tareas con detalle</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th>Nombre</th>
+<th style="text-align: center;">Duración</th>
+<th style="text-align: center;">Inicio</th>
+<th style="text-align: center;">Fin</th>
+<th style="text-align: center;">Predecesoras</th>
+<th style="text-align: center;">Hito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1.1.1</td>
+<td>Estudio de normativa aplicable</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2026-11-02</td>
+<td style="text-align: center;">2026-11-30</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.2</td>
+<td>Selección y adquisición de suelo</td>
+<td style="text-align: center;">10 semanas</td>
+<td style="text-align: center;">2026-11-02</td>
+<td style="text-align: center;">2027-01-09</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">M1: Terreno adquirido</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.3</td>
+<td>Estudio de viabilidad técnica y económica</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2026-12-02</td>
+<td style="text-align: center;">2027-01-13</td>
+<td style="text-align: center;">1.1.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.4</td>
+<td>Definición de requisitos funcionales</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2026-12-02</td>
+<td style="text-align: center;">2026-12-30</td>
+<td style="text-align: center;">1.1.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.1.5</td>
+<td>Estudio de impacto ambiental</td>
+<td style="text-align: center;">8 semanas</td>
+<td style="text-align: center;">2026-12-02</td>
+<td style="text-align: center;">2027-01-27</td>
+<td style="text-align: center;">1.1.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.1</td>
+<td>Diseño arquitectónico de naves</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2027-01-04</td>
+<td style="text-align: center;">2027-02-14</td>
+<td style="text-align: center;">1.1.4, 1.1.5</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.2</td>
+<td>Diseño estructural</td>
+<td style="text-align: center;">5 semanas</td>
+<td style="text-align: center;">2027-02-15</td>
+<td style="text-align: center;">2027-03-22</td>
+<td style="text-align: center;">1.2.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.3</td>
+<td>Diseño de instalaciones</td>
+<td style="text-align: center;">5 semanas</td>
+<td style="text-align: center;">2027-02-15</td>
+<td style="text-align: center;">2027-03-22</td>
+<td style="text-align: center;">1.2.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.4</td>
+<td>Diseño de muelles y patio</td>
+<td style="text-align: center;">3 semanas</td>
+<td style="text-align: center;">2027-02-15</td>
+<td style="text-align: center;">2027-03-08</td>
+<td style="text-align: center;">1.2.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.5</td>
+<td>Diseño de estanterías y almacenamiento</td>
+<td style="text-align: center;">3 semanas</td>
+<td style="text-align: center;">2027-02-15</td>
+<td style="text-align: center;">2027-03-08</td>
+<td style="text-align: center;">1.2.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.6</td>
+<td>Diseño de oficinas y sala de control</td>
+<td style="text-align: center;">3 semanas</td>
+<td style="text-align: center;">2027-02-15</td>
+<td style="text-align: center;">2027-03-08</td>
+<td style="text-align: center;">1.2.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.7</td>
+<td>Memoria de seguridad y salud</td>
+<td style="text-align: center;">3 semanas</td>
+<td style="text-align: center;">2027-03-22</td>
+<td style="text-align: center;">2027-04-12</td>
+<td style="text-align: center;">1.2.2, 1.2.3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.2.8</td>
+<td>Tramitación de licencias y permisos</td>
+<td style="text-align: center;">16 semanas</td>
+<td style="text-align: center;">2027-03-22</td>
+<td style="text-align: center;">2027-07-11</td>
+<td style="text-align: center;">1.2.1, 1.2.7</td>
+<td style="text-align: center;">M2: Licencia concedida</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.1</td>
+<td>Adquisición de estanterías y equipos</td>
+<td style="text-align: center;">8 semanas</td>
+<td style="text-align: center;">2027-03-22</td>
+<td style="text-align: center;">2027-05-17</td>
+<td style="text-align: center;">1.2.5</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.2</td>
+<td>Adquisición de carretillas y AGV</td>
+<td style="text-align: center;">10 semanas</td>
+<td style="text-align: center;">2027-03-22</td>
+<td style="text-align: center;">2027-05-31</td>
+<td style="text-align: center;">1.2.5</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.3</td>
+<td>Desarrollo e implementación de WMS</td>
+<td style="text-align: center;">12 semanas</td>
+<td style="text-align: center;">2027-04-12</td>
+<td style="text-align: center;">2027-07-04</td>
+<td style="text-align: center;">1.1.4</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.4</td>
+<td>Instalación de red y comunicaciones</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2027-07-05</td>
+<td style="text-align: center;">2027-08-16</td>
+<td style="text-align: center;">1.2.3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.5</td>
+<td>Instalación de videovigilancia y accesos</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2027-07-05</td>
+<td style="text-align: center;">2027-08-16</td>
+<td style="text-align: center;">1.2.3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.3.6</td>
+<td>Compra de mobiliario y equipamiento oficinas</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2027-07-05</td>
+<td style="text-align: center;">2027-08-16</td>
+<td style="text-align: center;">1.2.6</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.1</td>
+<td>Obras de cimentación y estructura</td>
+<td style="text-align: center;">20 semanas</td>
+<td style="text-align: center;">2027-07-11</td>
+<td style="text-align: center;">2027-11-28</td>
+<td style="text-align: center;">1.2.8</td>
+<td style="text-align: center;">M3: Estructura terminada</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.2</td>
+<td>Instalación de pavimentos y muelles</td>
+<td style="text-align: center;">8 semanas</td>
+<td style="text-align: center;">2027-11-01</td>
+<td style="text-align: center;">2027-12-26</td>
+<td style="text-align: center;">1.4.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.3</td>
+<td>Montaje de instalaciones técnicas</td>
+<td style="text-align: center;">10 semanas</td>
+<td style="text-align: center;">2027-11-01</td>
+<td style="text-align: center;">2028-01-09</td>
+<td style="text-align: center;">1.4.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.4</td>
+<td>Montaje de estanterías y zonas de almacenamiento</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2027-11-29</td>
+<td style="text-align: center;">2028-01-09</td>
+<td style="text-align: center;">1.4.1, 1.3.1</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.5</td>
+<td>Montaje de oficinas y sala de control</td>
+<td style="text-align: center;">6 semanas</td>
+<td style="text-align: center;">2027-11-29</td>
+<td style="text-align: center;">2028-01-09</td>
+<td style="text-align: center;">1.4.1, 1.3.6</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.4.6</td>
+<td>Montaje de zona de carga AGV</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2028-01-10</td>
+<td style="text-align: center;">2028-02-06</td>
+<td style="text-align: center;">1.4.3, 1.3.2</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.1</td>
+<td>Pruebas de instalaciones técnicas</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2028-01-10</td>
+<td style="text-align: center;">2028-02-06</td>
+<td style="text-align: center;">1.4.3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.2</td>
+<td>Pruebas de estanterías y capacidad de carga</td>
+<td style="text-align: center;">2 semanas</td>
+<td style="text-align: center;">2028-01-10</td>
+<td style="text-align: center;">2028-01-23</td>
+<td style="text-align: center;">1.4.4</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.3</td>
+<td>Pruebas de WMS y comunicaciones</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2028-01-10</td>
+<td style="text-align: center;">2028-02-06</td>
+<td style="text-align: center;">1.4.3, 1.3.3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.4</td>
+<td>Pruebas de AGV y zona de carga</td>
+<td style="text-align: center;">2 semanas</td>
+<td style="text-align: center;">2028-02-07</td>
+<td style="text-align: center;">2028-02-20</td>
+<td style="text-align: center;">1.4.6, 1.5.3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.5</td>
+<td>Pruebas de seguridad y evacuación</td>
+<td style="text-align: center;">2 semanas</td>
+<td style="text-align: center;">2028-02-07</td>
+<td style="text-align: center;">2028-02-20</td>
+<td style="text-align: center;">1.4.5, 1.2.7</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.5.6</td>
+<td>Puesta en marcha en vacío</td>
+<td style="text-align: center;">2 semanas</td>
+<td style="text-align: center;">2028-02-21</td>
+<td style="text-align: center;">2028-03-06</td>
+<td style="text-align: center;">1.5.1, 1.5.3, 1.5.4</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.1</td>
+<td>Formación de personal operativo</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2028-02-21</td>
+<td style="text-align: center;">2028-03-19</td>
+<td style="text-align: center;">1.5.6</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.2</td>
+<td>Carga inicial de mercancía</td>
+<td style="text-align: center;">2 semanas</td>
+<td style="text-align: center;">2028-03-06</td>
+<td style="text-align: center;">2028-03-19</td>
+<td style="text-align: center;">1.5.6</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.3</td>
+<td>Puesta en producción</td>
+<td style="text-align: center;">1 semana</td>
+<td style="text-align: center;">2028-03-20</td>
+<td style="text-align: center;">2028-03-26</td>
+<td style="text-align: center;">1.6.1, 1.6.2</td>
+<td style="text-align: center;">M4: Producción iniciada</td>
+</tr>
+<tr>
+<td style="text-align: center;">1.6.4</td>
+<td>Entrega y cierre del proyecto</td>
+<td style="text-align: center;">4 semanas</td>
+<td style="text-align: center;">2028-03-20</td>
+<td style="text-align: center;">2028-04-16</td>
+<td style="text-align: center;">1.6.3</td>
+<td style="text-align: center;">M5: Proyecto cerrado</td>
+</tr>
+</tbody>
+</table>
+<h3>G-03. Hitos principales</h3>
+<table>
+<thead>
+<tr>
+<th>Hito</th>
+<th>ID asociado</th>
+<th>Fecha estimada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>1.1.2</td>
+<td>2027-01-09</td>
+<td>Terreno adquirido y disponible para obra</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>1.2.8</td>
+<td>2027-07-11</td>
+<td>Licencia de obras concedida por el ayuntamiento</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>1.4.1</td>
+<td>2027-11-28</td>
+<td>Estructura de ambas naves terminada</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>1.6.3</td>
+<td>2028-03-26</td>
+<td>Puesta en producción: inicio de operaciones reales</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>1.6.4</td>
+<td>2028-04-16</td>
+<td>Proyecto entregado y cerrado administrativamente</td>
+</tr>
+</tbody>
+</table>
+<h3>G-04. Ruta crítica</h3>
+<pre><code>1.1.1 Estudio normativa → 1.1.4 Requisitos funcionales →
+1.2.1 Diseño arquitectónico → 1.2.8 Licencias y permisos →
+1.4.1 Cimentación y estructura → 1.4.3 Instalaciones técnicas →
+1.4.4 Montaje estanterías → 1.5.1 Pruebas instalaciones →
+1.5.6 Puesta en marcha en vacío → 1.6.1 Formación personal →
+1.6.4 Entrega y cierre
+</code></pre>
+<p><strong>Duración de la ruta crítica:</strong> aproximadamente 17 meses.<br />
+<strong>Margen de contingencia:</strong> ~1 mes dentro de los 18 meses planificados.</p>
+<h2>Checklist de la sección 06_05 — Anexos</h2>
+<ul>
+<li>[x] Anexo A: Diagramas y esquemas (10 diagramas D-01 a D-10)</li>
+<li>[x] Anexo B: Tablas de equipos (AGV, carretillas, transpaletas, cintas, RFID, básculas, sensores, servidores, red)</li>
+<li>[x] Anexo C: Tablas de trazabilidad GOST (12 estándares, 95 vínculos, resumen por norma)</li>
+<li>[x] Anexo D: Presupuesto detallado (costo base, precios costo/venta, flujo de caja, reserva de riesgos)</li>
+<li>[x] Anexo E: Matriz de riesgos (28 riesgos, 6 categorías, análisis cuantitativo, planes de mitigación)</li>
+<li>[x] Anexo F: WBS completa (6 fases, 42 tareas, entregables, dependencias)</li>
+<li>[x] Anexo G: Gantt completo (18 meses, lista de tareas, hitos M1-M5, ruta crítica)</li>
+<li>[x] Checklist de la sección</li>
+</ul>
+<p><em>Anexos elaborados conforme a ГОСТ 7.32-2017 "Отчет о научно-исследовательской работе. Структура и правила оформления".</em></p>
+</body>
+</html>

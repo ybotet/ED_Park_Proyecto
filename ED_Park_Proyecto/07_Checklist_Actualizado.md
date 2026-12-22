@@ -288,7 +288,7 @@
 - [x] 5.9 Gestión del proyecto (pasaporte, WBS, Gantt, recursos, riesgos)
 - [x] 5.10 Análisis de variantes
 - [x] 5.13 Anexos (planos, diagramas, tablas)
-- [ ] 5.14 Revisión final de formato y coherencia
+- [x] 5.14 Revisión final de formato y coherencia
 - [ ] 5.15 Exportar a PDF
 
 ## FASE 6 — Presentación y defensa
