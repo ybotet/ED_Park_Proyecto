@@ -289,7 +289,7 @@
 - [x] 5.10 Análisis de variantes
 - [x] 5.13 Anexos (planos, diagramas, tablas)
 - [x] 5.14 Revisión final de formato y coherencia
-- [ ] 5.15 Exportar a PDF
+- [x] 5.15 Exportar a PDF
 
 ## FASE 6 — Presentación y defensa
 
