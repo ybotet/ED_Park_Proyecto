@@ -11,18 +11,18 @@
 
 ```mermaid
 graph TD
-    subgraph WAN["WAN — доступ exterior"]
-        ISP[Fibra ISP\n1 Gbps]
-        LTE_W[LTE backup\n100 Mbps]
+    subgraph WAN["WAN — внешний доступ"]
+        ISP[Оптоволокно ISP\n1 Gbps]
+        LTE_W[LTE резерв\n100 Mbps]
     end
 
-    subgraph NUCLEO["Núcleo — Sala de control"]
+    subgraph NUCLEO["Ядро — Пульт управления"]
         FW[Firewall / Router\nperimetral]
-        SW_C1[SW-C1\nSwitch núcleo 10G]
-        SW_C2[SW-C2\nSwitch núcleo 10G]
+        SW_C1[SW-C1\nКоммутатор ядра 10G]
+        SW_C2[SW-C2\nКоммутатор ядра 10G]
         SRV1[SRV-01\nWMS]
         SRV2[SRV-02\nAGV / SCADA]
-        SRV3[SRV-03\nBackup]
+        SRV3[SRV-03\nРезерв]
         WLC[WLC\nControlador Wi-Fi]
         GM[Grandmaster\nPTP GPS]
         LTE_ENB[eNodeB\nLTE privado]
@@ -30,7 +30,7 @@ graph TD
         EDGE_SEC[Edge-GW-03\nSeguridad OT]
     end
 
-    subgraph NAVE_P["Distribución — Nave principal"]
+    subgraph NAVE_P["Распределение — Главный цех"]
         SW_D1[SW-D1 1G]
         SW_D2[SW-D2 1G]
         AP1[AP-1] & AP2[AP-2] & AP3[AP-3]
@@ -40,7 +40,7 @@ graph TD
         RSU1[RSU-1] & RSU2[RSU-2]
     end
 
-    subgraph NAVE_R["Distribución — Nave recepción"]
+    subgraph NAVE_R["Распределение — Цех приёмки"]
         SW_D3[SW-D3 1G]
         SW_D4[SW-D4 1G]
         AP7[AP-7] & AP8[AP-8]
@@ -50,7 +50,7 @@ graph TD
         RSU3[RSU-3] & RSU4[RSU-4]
     end
 
-    subgraph CAMPO["Campo — Patio y zona AGV"]
+    subgraph CAMPO["Поле — Площадка и зона AGV"]
         SW_F1[SW-F1 campo AGV]
         SW_F2[SW-F2 campo muelles]
         AP11[AP-11 ext] & AP12[AP-12 ext]
@@ -87,33 +87,33 @@ block-beta
     columns 7
 
     space:1
-    VERDE["Área verde 300 m²\n[MESH-1] [MESH-2]"]:3
+    VERDE["Зелёная зона 300 м²\n[MESH-1] [MESH-2]"]:3
     space:1
     space:2
 
     AP_OF["[AP-11]\n[AP-12]"]:1
-    OFIC["OFICINAS + SALA CONTROL 250 m²\n[SW-C1][SW-C2][SRV-01..03]\n[WLC][GM-PTP][EDGE-SEC]"]:2
-    AGV_Z["ZONA AGV 300 m²\n[SW-F1][EDGE-AGV]\n[RSU-5][Est.carga ×6]"]:2
+    OFIC["ОФИСЫ + ПУЛЬТ УПРАВЛЕНИЯ 250 м²\n[SW-C1][SW-C2][SRV-01..03]\n[WLC][GM-PTP][EDGE-SEC]"]:2
+    AGV_Z["ЗОНА AGV 300 м²\n[SW-F1][EDGE-AGV]\n[RSU-5][Est.carga ×6]"]:2
     AP_EXT["[AP-13]\n[AP-14]"]:1
     space:1
 
     AP_Z["[AP-1..6]\n[GNB-1..2]"]:1
-    NAVE_P["NAVE PRINCIPAL 2,000 m²\n— Zona A: estant. convecc. [RFID-pórtico ×2]\n— Zona B: T°control [EDGE-IOT][Sens.T°/HR ×20]\n— Zona C: alta rotación\n— Picking: [RFID-fijo ×2][básc.×3]\n[RSU-1][RSU-2][PLC-cintas]"]:4
+    NAVE_P["ГЛАВНЫЙ ЦЕХ 2,000 м²\n— Зона A: конв. стеллажи [RFID-портал ×2]\n— Зона B: контроль T° [EDGE-IOT][Sens.T°/HR ×20]\n— Зона C: высокая оборачиваемость\n— Пикинг: [RFID-fijo ×2][весы×3]\n[RSU-1][RSU-2][PLC-cintas]"]:4
     space:1
     space:1
 
     AP_R["[AP-7..10]\n[GNB-3..4]"]:1
-    NAVE_R["NAVE RECEPCIÓN/EXPEDICIÓN 1,100 m²\n— Muelles M-01..M-04 [PLC-muelles ×2]\n— Verificación [básc.plat.×2][RFID-pórtico ×2]\n— Staging entrada/salida\n[EDGE-MU][RSU-3][RSU-4]\n[Cinta CT-01..CT-03]"]:4
+    NAVE_R["ЦЕХ ПРИЁМКИ/ОТГРУЗКИ 1,100 м²\n— Причалы M-01..M-04 [PLC-muelles ×2]\n— Верификация [платф.весы×2][RFID-портал ×2]\n— Стейджинг вход/выход\n[EDGE-MU][RSU-3][RSU-4]\n[Конвейер CT-01..CT-03]"]:4
     space:1
     space:1
 
     AP_PT["[AP-11ext]\n[AP-12ext]"]:1
-    PATIO["PATIO MANIOBRAS 700 m²\n[Cámaras PTZ ×4][barreras]\n[AGV-1..6 en tránsito]"]:4
+    PATIO["МАНЕВРОВАЯ ПЛОЩАДКА 700 м²\n[Камеры PTZ ×4][шлагбаумы]\n[AGV-1..6 в пути]"]:4
     space:1
     APARCA:1
 
     space:1
-    MUELLES["MUELLES  M-01  M-02  M-03  M-04\n[SW-F2][Sens.puertas ×6]"]:5
+    ПРИЧАЛЫ["ПРИЧАЛЫ  M-01  M-02  M-03  M-04\n[SW-F2][Датчики дверей ×6]"]:5
     space:1
 ```
 
@@ -128,24 +128,24 @@ graph LR
         FW_NODE[" "]
     end
 
-    subgraph OT["Zona OT — control industrial"]
-        VLAN10["VLAN 10 — AGV-CONTROL\nPrioridad: MÁXIMA DSCP EF\nAGV OBU · RSU V2X · Edge-GW-02\nLatencia: < 5 ms"]
-        VLAN20["VLAN 20 — INDUSTRIAL-CTRL\nPrioridad: ALTA DSCP AF41\nPLC muelles · PLC cintas · Edge-GW-04\nLatencia: < 20 ms"]
-        VLAN40["VLAN 40 — IOT-SENSORS\nPrioridad: MEDIA DSCP AF21\nSensores T°/HR · presencia · puertas\nRetención: 90 días"]
+    subgraph OT["Зона OT — промышленное управление"]
+        VLAN10["VLAN 10 — AGV-CONTROL\nПриоритет: МАКСИМАЛЬНЫЙ DSCP EF\nAGV OBU · RSU V2X · Edge-GW-02\nЗадержка: < 5 ms"]
+        VLAN20["VLAN 20 — INDUSTRIAL-CTRL\nПриоритет: ВЫСОКИЙ DSCP AF41\nPLC muelles · PLC cintas · Edge-GW-04\nЗадержка: < 20 ms"]
+        VLAN40["VLAN 40 — IOT-SENSORS\nПриоритет: СРЕДНИЙ DSCP AF21\nДатчики T°/HR · присутствие · двери\nХранение: 90 дней"]
     end
 
-    subgraph IT["Zona IT — negocio y gestión"]
-        VLAN30["VLAN 30 — WMS-SERVERS\nPrioridad: ALTA DSCP AF31\nSRV-01 · SRV-02 · SRV-03\nDisponibilidad: 99.9 %"]
-        VLAN50["VLAN 50 — WIFI-OPERARIOS\nPrioridad: MEDIA DSCP AF11\nTerminales mano · tabletas · escáneres\nUsuarios: hasta 30"]
-        VLAN60["VLAN 60 — CAMERAS-CCTV\nPrioridad: NORMAL DSCP CS0\nCámaras IP interior · exterior\nAncho de banda: 4 Mbps/cámara"]
-        VLAN70["VLAN 70 — ADMIN-OFICINAS\nPrioridad: NORMAL DSCP CS0\nPCs · impresoras · teléfonos"]
+    subgraph IT["Зона IT — бизнес и управление"]
+        VLAN30["VLAN 30 — WMS-SERVERS\nПриоритет: ВЫСОКИЙ DSCP AF31\nSRV-01 · SRV-02 · SRV-03\nДоступность: 99.9 %"]
+        VLAN50["VLAN 50 — WIFI-OPERARIOS\nПриоритет: СРЕДНИЙ DSCP AF11\nРучные терминалы · планшеты · сканеры\nПользователи: до 30"]
+        VLAN60["VLAN 60 — CAMERAS-CCTV\nПриоритет: НОРМАЛЬНЫЙ DSCP CS0\nКамеры IP внутренние · внешние\nПропускная способность: 4 Мбит/с/камера"]
+        VLAN70["VLAN 70 — ADMIN-OFICINAS\nПриоритет: НОРМАЛЬНЫЙ DSCP CS0\nПК · принтеры · телефоны"]
     end
 
-    subgraph MGMT["Gestión de red"]
-        VLAN99["VLAN 99 — MGMT\nPrioridad: ALTA DSCP CS6\nInterfaces mgmt switches · APs · WLC"]
+    subgraph MGMT["Управление сетью"]
+        VLAN99["VLAN 99 — MGMT\nПриоритет: ВЫСОКИЙ DSCP CS6\nInterfaces mgmt switches · APs · WLC"]
     end
 
-    subgraph EXTERIOR["Zona exterior / clientes"]
+    subgraph EXTERIOR["Внешняя зона / клиенты"]
         EXT[ERP cliente · TMS · Portal web]
     end
 
@@ -154,10 +154,12 @@ graph LR
     VLAN40 -->|"MQTT → broker SRV-02"| VLAN30
     VLAN30 <-->|"REST API interna"| VLAN50
     VLAN30 -->|"API Gateway TLS 1.3\nOAuth 2.0"| EXTERIOR
-    FIREWALL <-->|"Segmentación OT/IT"| OT
-    FIREWALL <-->|"Segmentación IT/Exterior"| IT
-    VLAN99 -.->|"Acceso mgmt restringido"| OT
-    VLAN99 -.->|"Acceso mgmt restringido"| IT
+    FIREWALL <-->|"Сегментация OT/IT"| OT
+    FIREWALL <-->|"Сегментация IT/Внешняя"| IT
+    VLAN99 -.->|"Ограниченный
+доступ mgmt"| OT
+    VLAN99 -.->|"Ограниченный
+доступ mgmt"| IT
 ```
 
 ### А-04. Избыточность каналов связи
@@ -167,36 +169,37 @@ graph LR
 
 ```mermaid
 graph TD
-    subgraph NIVEL_1["Nivel 1 — Backbone en anillo RSTP"]
-        C1[SW-C1 10G] <-->|"Primario\nfibra OM4 10G\nRSTP < 50 ms"| C2[SW-C2 10G]
-        C1 <-.->|"Backup\nanillo cerrado"| C2
+    subgraph NIVEL_1["Уровень 1 — Оптическое кольцо RSTP"]
+        C1[SW-C1 10G] <-->|"Основной\nfibra OM4 10G\nRSTP < 50 ms"| C2[SW-C2 10G]
+        C1 <-.->|"Резерв\nanillo cerrado"| C2
     end
 
-    subgraph NIVEL_2["Nivel 2 — WAN dual"]
-        FIBRA["Fibra ISP 1 Gbps\n↑↓ primario"]
-        LTE_BK["LTE backup 100 Mbps\nfailover < 30 s"]
-        FIBRA -->|normal| C1
-        LTE_BK -.->|failover automático| C1
+    subgraph NIVEL_2["Уровень 2 — Двойной WAN"]
+        FIBRA["Оптоволокно ISP 1 Gbps\n↑↓ основной"]
+        LTE_BK["LTE резерв 100 Mbps\nfailover < 30 с"]
+        FIBRA -->|нормальный| C1
+        LTE_BK -.->|автоматический
+failover| C1
     end
 
-    subgraph NIVEL_3["Nivel 3 — AGV doble radio"]
+    subgraph NIVEL_3["Уровень 3 — Двойное радио AGV"]
         AGV_N[AGV-1..6]
-        WIFI6["Wi-Fi 6E 5 GHz\nprimario < 5 ms"]
+        WIFI6["Wi-Fi 6E 5 GHz\nосновной < 5 ms"]
         G5["5G privado\nbackup < 1 ms"]
-        AGV_N <-->|primario| WIFI6
-        AGV_N <-.->|backup activo| G5
+        AGV_N <-->|основной| WIFI6
+        AGV_N <-.->|активный резерв| G5
         WIFI6 --> C2
         G5 --> CORE5G[Core 5G NPN]
         CORE5G --> C1
     end
 
-    subgraph NIVEL_4["Nivel 4 — Alimentación ininterrumpida"]
-        RED_E["Red eléctrica\nprincipal"]
+    subgraph NIVEL_4["Уровень 4 — Бесперебойное питание"]
+        RED_E["Электросеть\nосновная"]
         SAI1["SAI-1 UPS\n3,000 VA / 15 min"]
         SAI2["SAI-2 UPS\n3,000 VA / 15 min"]
         GEN["Generador\nemergencia 20 kVA"]
         RED_E --> SAI1 & SAI2
-        GEN -.->|"arranque < 10 s"| SAI1
+        GEN -.->|"запуск < 10 с"| SAI1
         SAI1 --> C1 & SRV1[SRV-01] & SRV2[SRV-02]
         SAI2 --> C2 & SRV3[SRV-03]
     end
@@ -216,28 +219,28 @@ graph TD
 sequenceDiagram
     participant AGV1 as AGV-1 (OBU)
     participant AGV2 as AGV-2 (OBU)
-    participant RSU1 as RSU-1 (intersección nave P)
+    participant RSU1 as RSU-1 (пересечение цеха P)
     participant SRV as Servidor V2X (SRV-02)
     participant RSU3 as RSU-3 (muelle M-01)
-    participant CAM as Cámara IP + visión
+    participant CAM as Камера IP + зрение
 
-    Note over AGV1,RSU1: Fase 1 — Transmisión de posición (10 Hz)
+    Note over AGV1,RSU1: Фаза 1 — Передача позиции (10 Гц)
     AGV1->>RSU1: BSM: pos(4.2,12.1) v=1.2m/s dir=N
     AGV2->>RSU1: BSM: pos(4.0,8.3) v=0.9m/s dir=N
-    RSU1->>SRV: Reenvío BSM AGV-1 y AGV-2
+    RSU1->>SRV: Пересылка BSM AGV-1 и AGV-2
 
-    Note over SRV,RSU1: Fase 2 — Detección de riesgo de colisión
-    CAM->>SRV: Detección visual: 2 AGV en trayectoria convergente
-    SRV->>SRV: Cálculo TTC (Time to Collision) = 2.3 s
-    SRV->>RSU1: ICA: alerta colisión inminente zona (4.1, 10.0)
+    Note over SRV,RSU1: Фаза 2 — Обнаружение риска столкновения
+    CAM->>SRV: Визуальное обнаружение: 2 AGV на сходящихся траекториях
+    SRV->>SRV: Расчёт TTC (Time to Collision) = 2.3 с
+    SRV->>RSU1: ICA: предупреждение о неминуемом столкновении зона (4.1, 10.0)
     RSU1->>AGV1: ICA: reducir velocidad, ceder paso
-    RSU1->>AGV2: ICA: detener en posición actual
+    RSU1->>AGV2: ICA: остановка в текущей позиции
 
     Note over AGV1,AGV2: Fase 3 — Maniobra de seguridad
     AGV1->>AGV1: Reducir v → 0.3 m/s
     AGV2->>AGV2: Detener (v=0)
     AGV1->>RSU1: BSM: pos(4.2,10.5) v=0.3m/s
-    Note over AGV1,AGV2: Cruce completado sin colisión
+    Note over AGV1,AGV2: Пересечение завершено без столкновения
 
     Note over RSU3,AGV1: Fase 4 — Acceso a muelle
     RSU3->>AGV1: SPaT: puerta M-01 ABIERTA, acceso habilitado
@@ -254,43 +257,43 @@ sequenceDiagram
 
 ```mermaid
 graph TB
-    subgraph PLANTA["Planta del ED Park — Vista esquemática de cobertura"]
+    subgraph PLANTA["План ED Park — Схема покрытия"]
 
-        subgraph NP["NAVE PRINCIPAL 2,000 m²\nAltura libre 8 m — APs en techo h=7 m"]
+        subgraph NP["ГЛАВНЫЙ ЦЕХ 2,000 м²\nAltura libre 8 m — APs en techo h=7 m"]
             AP1C(("AP-1\nCh 36\n25m"))
             AP2C(("AP-2\nCh 40\n25m"))
             AP3C(("AP-3\nCh 44\n25m"))
             AP4C(("AP-4\nCh 36\n25m"))
             AP5C(("AP-5\nCh 40\n25m"))
             AP6C(("AP-6\nCh 44\n25m"))
-            AP1C -.-|"solapamiento\n≥ 20 %"| AP2C
-            AP2C -.-|"solapamiento\n≥ 20 %"| AP3C
-            AP4C -.-|"solapamiento\n≥ 20 %"| AP5C
-            AP5C -.-|"solapamiento\n≥ 20 %"| AP6C
-            AP1C -.-|"solapamiento\n≥ 20 %"| AP4C
-            AP2C -.-|"solapamiento\n≥ 20 %"| AP5C
-            AP3C -.-|"solapamiento\n≥ 20 %"| AP6C
+            AP1C -.-|"перекрытие\n≥ 20 %"| AP2C
+            AP2C -.-|"перекрытие\n≥ 20 %"| AP3C
+            AP4C -.-|"перекрытие\n≥ 20 %"| AP5C
+            AP5C -.-|"перекрытие\n≥ 20 %"| AP6C
+            AP1C -.-|"перекрытие\n≥ 20 %"| AP4C
+            AP2C -.-|"перекрытие\n≥ 20 %"| AP5C
+            AP3C -.-|"перекрытие\n≥ 20 %"| AP6C
         end
 
-        subgraph NR["NAVE RECEPCIÓN 1,100 m²\nAltura libre 7 m — APs en techo h=6 m"]
+        subgraph NR["NAVE ПРИЁМКА 1,100 m²\nAltura libre 7 m — APs en techo h=6 m"]
             AP7C(("AP-7\nCh 36\n22m"))
             AP8C(("AP-8\nCh 40\n22m"))
             AP9C(("AP-9\nCh 44\n22m"))
             AP10C(("AP-10\nCh 36\n22m"))
-            AP7C -.-|"solapamiento\n≥ 20 %"| AP8C
-            AP8C -.-|"solapamiento\n≥ 20 %"| AP9C
-            AP9C -.-|"solapamiento\n≥ 20 %"| AP10C
-            AP7C -.-|"solapamiento\n≥ 20 %"| AP10C
+            AP7C -.-|"перекрытие\n≥ 20 %"| AP8C
+            AP8C -.-|"перекрытие\n≥ 20 %"| AP9C
+            AP9C -.-|"перекрытие\n≥ 20 %"| AP10C
+            AP7C -.-|"перекрытие\n≥ 20 %"| AP10C
         end
 
-        subgraph EXT["EXTERIOR — Patio y zona AGV\nAPs en mástil h=4 m"]
+        subgraph EXT["EXTERIOR — Patio y zona AGV\nAP на мачте h=4 м"]
             AP11C(("AP-11\nCh 149\n40m\next"))
             AP12C(("AP-12\nCh 153\n40m\next"))
             AP13C(("AP-13\nCh 157\n40m\next"))
             AP14C(("AP-14\nCh 161\n40m\next"))
-            AP11C -.-|"solapamiento"| AP12C
-            AP12C -.-|"solapamiento"| AP13C
-            AP13C -.-|"solapamiento"| AP14C
+            AP11C -.-|"перекрытие"| AP12C
+            AP12C -.-|"перекрытие"| AP13C
+            AP13C -.-|"перекрытие"| AP14C
         end
 
         NP -.-|"handover\nseamless"| NR
@@ -298,10 +301,10 @@ graph TB
         NP -.-|"handover\nseamless"| EXT
     end
 
-    subgraph PARAMS["Parámetros de diseño RF"]
-        P1["Radio cobertura interior: ~25 m\n(obstáculos metálicos, h=7 m)"]
-        P2["Radio cobertura exterior: ~40 m\n(línea de vista, h=4 m)"]
-        P3["Solapamiento mínimo: 20 %\n(condición para handover sin pérdida)"]
+    subgraph PARAMS["Параметры проектирования RF"]
+        P1["Радиус покрытия внутри: ~25 m\n(металлические препятствия, h=7 м)"]
+        P2["Радиус покрытия снаружи: ~40 m\n(прямая видимость, h=4 м)"]
+        P3["Минимальное перекрытие: 20 %\n(условие для handover без потерь)"]
         P4["Bandas utilizadas:\n2.4 GHz (legacy) + 5 GHz (operarios)\n6 GHz (AGV — canal exclusivo)"]
         P5["Seguridad: WPA3-Enterprise\n802.1X + certificados X.509"]
     end
@@ -314,18 +317,18 @@ graph TB
 
 ```mermaid
 graph TD
-    GPS_ANT["🛰 Antena GPS exterior\nReferencia UTC global"]
+    GPS_ANT["🛰 Antena GPS внешние\nReferencia UTC global"]
 
-    subgraph GM_LEVEL["Grandmaster Clock — Nivel 0"]
-        GM["Meinberg LANTIME M300\nGrandmaster PTP GPS\nPrecisión: ±50 ns\nProtocolo: PTP v2.1 IEEE 1588-2019"]
+    subgraph GM_LEVEL["Grandmaster Clock — Уровень 0"]
+        GM["Meinberg LANTIME M300\nGrandmaster PTP GPS\nТочность: ±50 нс\nПротокол: PTP v2.1 IEEE 1588-2019"]
     end
 
-    subgraph BC_LEVEL["Boundary Clock — Nivel 1\nSwitches núcleo"]
+    subgraph BC_LEVEL["Boundary Clock — Nivel 1\nКоммутаторы ядра"]
         BC1["SW-C1\nBoundary Clock\n±100 ns\nDomain: 0"]
         BC2["SW-C2\nBoundary Clock\n±100 ns\nDomain: 0\n(backup BC)"]
     end
 
-    subgraph TC_LEVEL["Transparent Clock — Nivel 2\nSwitches distribución y campo"]
+    subgraph TC_LEVEL["Transparent Clock — Nivel 2\nКоммутаторы распределения и поля"]
         TC1["SW-D1\nTransparent Clock\n±500 ns"]
         TC2["SW-D2\nTransparent Clock\n±500 ns"]
         TC3["SW-D3\nTransparent Clock\n±500 ns"]
@@ -339,10 +342,10 @@ graph TD
         OC3["AGV-1..6\nControlador embarcado\n±1 µs"]
         OC4["PLC muelles ×2\n±1 µs"]
         OC5["RSU V2X ×5\n±1 µs"]
-        OC6["Cámaras IP ×12\n±1 µs"]
+        OC6["Камеры IP ×12\n±1 µs"]
     end
 
-    GPS_ANT -->|"señal GPS 1PPS\n±20 ns"| GM
+    GPS_ANT -->|"сигнал GPS 1PPS\n±20 ns"| GM
     GM -->|"PTP Announce\nSync / Follow_Up\nDelay_Req / Resp"| BC1
     GM -.->|"PTP backup\n(GM falla → BC1 asume)"| BC2
     BC1 -->|"PTP Sync"| TC1 & TC3
@@ -371,34 +374,34 @@ graph LR
     subgraph USUARIOS["Usuarios"]
         U1["👤 Supervisor\nPC sala control"]
         U2["📱 Operario\nTerminal mano"]
-        U3["🔧 Técnico\nTablet"]
+        U3["🔧 Техник\nTablet"]
         U4["🌐 Cliente\nNavegador web"]
     end
 
-    subgraph UI_MOD["M-06 Interfaz de usuario"]
+    subgraph UI_MOD["M-06 Интерфейс пользователя"]
         WEB["Portal web\nReact 18 + TypeScript"]
-        APP["App móvil\nReact Native"]
+        APP["Мобильное приложение\nReact Native"]
     end
 
-    subgraph BUS["Bus de integración — SRV-02"]
+    subgraph BUS["Шина интеграции — SRV-02"]
         MQTT_B["MQTT Broker v5\nMosquitto"]
         REST_GW["REST API Gateway\nOpenAPI 3.0"]
         WS_SRV["WebSocket\nsocket.io"]
     end
 
-    subgraph MODULOS["Módulos de negocio"]
+    subgraph MODULOS["Бизнес-модули"]
         M01["M-01 WMS\nSpring Boot\nSRV-01"]
         M02["M-02 Control AGV\nROS 2 / Python\nSRV-02"]
         M03["M-03 V2X/V2I\nProcesador mensajes\nSRV-02"]
         M04["M-04 SCADA\nIgnition / WinCC\nSRV-02"]
-        M05["M-05 Integración\nKong API Gateway\nSRV-01"]
+        M05["M-05 Интеграция\nKong API Gateway\nSRV-01"]
     end
 
-    subgraph DATOS["Capa de datos"]
+    subgraph DATOS["Слой данных"]
         DB1[("PostgreSQL\nWMS + pedidos")]
         DB2[("InfluxDB\nSCADA + T°")]
         DB3[("TimescaleDB\nAGV + misiones")]
-        BK[("SRV-03\nBackup diario")]
+        BK[("SRV-03\nРезерв diario")]
     end
 
     subgraph CAMPO["Campo"]
@@ -445,41 +448,41 @@ graph LR
 
 ```mermaid
 flowchart TD
-    PROV["🚛 Camión en patio\nproveedor / transportista"]
+    PROV["🚛 Грузовик на площадке\nпоставщик / перевозчик"]
 
-    subgraph RECEPCION["RECEPCIÓN"]
+    subgraph RECEPCION["ПРИЁМКА"]
         MUELLE["Muelle M-01 o M-02\nSPaT: puerta ABIERTA"]
-        DESCARGA["Descarga de mercancía\noperario + transpaleta"]
-        VERIF["Verificación:\n• Escaneo RFID pórtico\n• Pesaje báscula plataforma\n• Inspección visual"]
-        REG_WMS["Registro en WMS M-01:\n• Albarán vs. orden de compra\n• Asignación de ubicación\n• Generación etiqueta RFID pallet"]
+        DESCARGA["Разгрузка товара\nоператор + транспаллета"]
+        VERIF["Верификация:\n• Сканирование RFID портала\n• Взвешивание на платформенных весах\n• Визуальный осмотр"]
+        REG_WMS["Регистрация в WMS M-01:\n• Накладная vs. заказ на закупку\n• Назначение места хранения\n• Генерация RFID-метки поддона"]
     end
 
-    subgraph ALMACENAMIENTO["ALMACENAMIENTO"]
+    subgraph ХРАНЕНИЕ["ХРАНЕНИЕ"]
         STAGING["Zona staging entrada"]
         AGV_TR["AGV asignado\npor M-02 Control AGV"]
-        V2X_RUTA["Ruta calculada + V2X\ncoordinación intersecciones"]
+        V2X_RUTA["Рассчитанный маршрут + V2X\nкоординация перекрёстков"]
         UBIC["Pallet depositado en\nZona A / B / C\nWMS actualiza stock"]
     end
 
-    subgraph PICKING["PICKING Y PREPARACIÓN"]
-        ORDEN["Orden de pedido\ncliente vía M-05"]
+    subgraph PICKING["ПИКИНГ И ПОДГОТОВКА"]
+        ORDEN["Заказ клиента\nклиент через M-05"]
         PICK_TASK["WMS genera ruta\nde picking optimizada"]
         AGV_PICK["AGV trae pallet\na zona de picking"]
-        PICK_OP["Operario: extrae unidades\n+ escáner RFID confirmación"]
-        EMBAL["Embalaje + pesaje mesa\n+ impresión etiqueta envío"]
+        PICK_OP["Оператор: извлечение единиц\n+ сканер RFID подтверждение"]
+        EMBAL["Упаковка + взвешивание на столе\n+ печать этикетки отправки"]
     end
 
-    subgraph EXPEDICION["EXPEDICIÓN"]
-        CONSOLID["Consolidación por\nruta o cliente"]
+    subgraph EXPEDICION["ОТГРУЗКА"]
+        CONSOLID["Консолидация по\nмаршруту или клиенту"]
         STAGING_OUT["Zona staging salida"]
         MUELLE_EXP["Muelle M-03 o M-04\nSPaT: puerta ABIERTA"]
-        DESPACHO["Carga en camión\n+ cierre pedido WMS"]
-        NOTIF["Webhook → ERP cliente\nconfirmación despacho"]
+        DESPACHO["Загрузка в грузовик\n+ закрытие заказа WMS"]
+        NOTIF["Webhook → ERP клиента\nподтверждение отгрузки"]
     end
 
-    subgraph MONITOREO["MONITOREO TRANSVERSAL"]
+    subgraph MONITOREO["СКВОЗНОЙ МОНИТОРИНГ"]
         SCADA_M["SCADA M-04:\n• T°/HR zona B\n• Estado muelles\n• Alertas"]
-        PTP_M["PTP IEEE 1588:\ntimestamp ±1 µs\nen todos los eventos"]
+        PTP_M["PTP IEEE 1588:\ntimestamp ±1 µs\nen todos los события"]
         LOG["Logs auditables\nSRV-03 backup"]
     end
 
@@ -492,7 +495,7 @@ flowchart TD
     ORDEN --> PICK_TASK --> AGV_PICK --> PICK_OP --> EMBAL
     EMBAL --> CONSOLID --> STAGING_OUT --> MUELLE_EXP --> DESPACHO --> NOTIF
     SCADA_M -.->|"alertas T°"| REG_WMS
-    SCADA_M -.->|"control puertas"| MUELLE & MUELLE_EXP
+    SCADA_M -.->|"control двери"| MUELLE & MUELLE_EXP
     PTP_M -.->|"timestamp"| VERIF & UBIC & PICK_OP & DESPACHO
     LOG -.->|"registro"| REG_WMS & UBIC & DESPACHO
 ```
@@ -504,23 +507,23 @@ flowchart TD
 
 ```mermaid
 graph TB
-    subgraph INTERNO["ED Park — Sistemas internos"]
-        subgraph OT_INT["Zona OT (VLAN 10/20/40)"]
+    subgraph INTERNO["ED Park — Внутренние системы"]
+        subgraph OT_INT["Зона OT (VLAN 10/20/40)"]
             M02_I["M-02\nControl AGV"]
             M03_I["M-03\nV2X/V2I"]
             M04_I["M-04\nSCADA"]
         end
 
-        subgraph IT_INT["Zona IT (VLAN 30/50)"]
+        subgraph IT_INT["Зона IT (VLAN 30/50)"]
             M01_I["M-01\nWMS"]
-            M05_I["M-05\nIntegración"]
+            M05_I["M-05\nИнтеграция"]
             M06_I["M-06\nUI"]
         end
 
         FW_OT["Firewall OT/IT\nEdge-GW-03"]
     end
 
-    subgraph CAMPO_INT["Infraestructura física"]
+    subgraph CAMPO_INT["Физическая инфраструктура"]
         AGV_INT["AGV ×6\nOBU V2X"]
         RSU_INT["RSU ×5\nV2X fijos"]
         PLC_INT["PLC ×4\nmuelles + cintas"]
@@ -528,19 +531,19 @@ graph TB
         EGW_INT["Edge GW ×4"]
     end
 
-    subgraph EXTERNO_INT["Sistemas externos del cliente"]
+    subgraph EXTERNO_INT["Внешние системы клиента"]
         ERP_INT["ERP cliente\n(SAP / 1C)"]
         TMS_INT["TMS cliente"]
         PORTAL_INT["Portal web\ncliente"]
         EMAIL_INT["Email / SMS\nnotificaciones"]
     end
 
-    subgraph PROTOCOLOS["Protocolos de integración"]
-        P_MQTT["MQTT v5\nasíncrono\nQoS 1"]
-        P_OPCUA["OPC-UA\nsíncrono\ngarantizado"]
-        P_REST["REST / JSON\nHTTPS TLS 1.3\nsíncrono"]
+    subgraph PROTOCOLOS["Протоколы интеграции"]
+        P_MQTT["MQTT v5\nасинхронный\nQoS 1"]
+        P_OPCUA["OPC-UA\nсинхронный\nгарантированный"]
+        P_REST["REST / JSON\nHTTPS TLS 1.3\nсинхронный"]
         P_EDI["EDI X12 / EDIFACT\no REST/JSON\ncliente ERP legacy"]
-        P_WH["Webhooks HTTPS\nasíncrono\neventos"]
+        P_WH["Webhooks HTTPS\nасинхронный\nсобытия"]
     end
 
     M02_I <-->|"MQTT v5\nVLAN 10"| AGV_INT
@@ -557,7 +560,7 @@ graph TB
     M06_I <-->|"REST + WebSocket\nVLAN 50"| M04_I
 
     OT_INT <-->|"ACL estricta\nfirewall OT/IT"| FW_OT
-    FW_OT <-->|"tráfico permitido"| IT_INT
+    FW_OT <-->|"разрешённый трафик"| IT_INT
 
     M05_I <-->|"REST / EDI\nTLS 1.3 + OAuth 2.0"| ERP_INT
     M05_I <-->|"REST / JSON\nTLS 1.3"| TMS_INT
@@ -583,7 +586,7 @@ graph TB
 |:--:|-----------------|:--------:|---------|-------------|:-----------------:|:-------------------:|
 | AGV-01 до AGV-06 | STILL RX 20-20 AGV (или экв.) | 6 | Транспортировка паллет между зонами | Главный корпус + корпус приемки + зона AGV | 3,500,000 | 21,000,000 |
 
-**Спецификации:** Грузоподъемность 1,000 кг; скорость 6 км/ч (загружен) / 8 км/ч (пустой); autonomía 8 ч; наведение магнитной лентой + LiDAR; связь Wi-Fi 6E + частная 5G + OBU V2X; экстренная остановка < 500 мс.
+**Спецификации:** Грузоподъемность 1,000 кг; скорость 6 км/ч (загружен) / 8 км/ч (пустой); автономность 8 ч; наведение магнитной лентой + LiDAR; связь Wi-Fi 6E + частная 5G + OBU V2X; экстренная остановка < 500 мс.
 
 ### Б-02. Погрузочно-разгрузочные машины
 | # | Тип | Модель reference | Количество | Грузоподъемность | Функция | Стоимость ед. (₽) | Общая стоимость (₽) |
