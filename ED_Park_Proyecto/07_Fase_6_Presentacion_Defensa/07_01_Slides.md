@@ -365,8 +365,8 @@ Se identificaron 28 riesgos en 6 categorías. Tres riesgos son críticos (Alto):
 
 | Aspecto | Básica | Intermedia (recomendada) | Completa |
 |---------|--------|-------------------------|----------|
-| Presupuesto total | 87,750,000 ₽ | 117,000,000 ₽ | 146,250,000 ₽ |
-| Costo base | 67,500,000 ₽ | 90,000,000 ₽ | 112,500,000 ₽ |
+| Presupuesto total | 87,750,000 ₽ | 126,163,700 ₽ | 146,250,000 ₽ |
+| Costo base | 67,500,000 ₽ | 97,049,000 ₽ | 112,500,000 ₽ |
 | AGV/AMR | 2 | 6 | 8 |
 | Tecnologías telecom | 8 de 17 | 17 de 17 | 17 de 17 + mejoras |
 | Sensores IoT | 30 | 76 | 120 |
